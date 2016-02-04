@@ -206,6 +206,8 @@ ohjelmiston osa-alueita/lohkoja?
 ![](https://www.lucidchart.com/publicSegments/view/f98835d0-b9a3-4195-b328-ceeae860e8a5/image.png)
 Lisälaitteen valinta PetCapsule sovelluksessa
 ![](https://www.lucidchart.com/publicSegments/view/e5a3adf4-d843-4ff7-9f45-44b0466c042b/image.png)
+"Herkkutykki"- laitteen käyttö
+![](https://www.lucidchart.com/publicSegments/view/e882acf8-c81e-463a-993d-66a57fb7ef45/image.png)
 
 
 ### Käyttötapaus 4
