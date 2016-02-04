@@ -202,7 +202,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   Oikean kopin valinta PetCapsule sovelluksessa
+![](https://www.lucidchart.com/publicSegments/view/f98835d0-b9a3-4195-b328-ceeae860e8a5/image.png)
+
 
 ### Käyttötapaus 4
 
