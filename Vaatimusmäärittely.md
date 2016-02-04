@@ -204,6 +204,8 @@ ohjelmiston osa-alueita/lohkoja?
 
    Oikean kopin valinta PetCapsule sovelluksessa
 ![](https://www.lucidchart.com/publicSegments/view/f98835d0-b9a3-4195-b328-ceeae860e8a5/image.png)
+Lisälaitteen valinta PetCapsule sovelluksessa
+![](https://www.lucidchart.com/publicSegments/view/e5a3adf4-d843-4ff7-9f45-44b0466c042b/image.png)
 
 
 ### Käyttötapaus 4
