@@ -1,1 +1,1 @@
-:)
+[Vaatimusmäärittely](Vaatimusmäärittely)
