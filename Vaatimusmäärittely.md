@@ -208,7 +208,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+![](https://www.lucidchart.com/publicSegments/view/320b00ac-e554-4ee4-94f3-021432096783/image.png)
 
 ## Riskit  (Risks)
 
