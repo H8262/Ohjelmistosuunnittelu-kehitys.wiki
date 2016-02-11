@@ -191,6 +191,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
+   * [Rekisteröinti](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys.wiki.git)
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 2
