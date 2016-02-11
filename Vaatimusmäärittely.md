@@ -24,9 +24,8 @@ Sisällysluettelo ?
 
 
 ## Johdatus
-
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
+  * Tämä on vaatimusmäärittely dokumentti PetCapsule tuotteeseen. [Mikä on tämän dokumentin tehtävä?]
+  * Tämä vaatimusmäärittely on PetCapsule tuotteeseen liittyvä dokumentti. [Mihin tämä dokumentti liittyy?]
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
