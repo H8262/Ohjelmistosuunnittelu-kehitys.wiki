@@ -215,8 +215,8 @@ Lisälaitteen valinta PetCapsule sovelluksessa
 
 
 ### Käyttötapaus 4
-Yleinen hallinta
-![](https://www.lucidchart.com/publicSegments/view/4d050c56-a6ef-4283-b041-60539593a672/image.png)
+Perus tilanne
+![](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
 Kameran hallinta
 ![](https://www.lucidchart.com/publicSegments/view/da65c75d-871e-4f02-93d3-0737121d3d7b/image.png)
 Ruokinta häiriö
