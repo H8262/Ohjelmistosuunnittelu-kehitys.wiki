@@ -216,7 +216,7 @@ Lisälaitteen valinta PetCapsule sovelluksessa
 
 ### Käyttötapaus 4
 Yleinen hallinta
-![](https://www.lucidchart.com/publicSegments/view/320b00ac-e554-4ee4-94f3-021432096783/image.png)
+![](https://www.lucidchart.com/publicSegments/view/4d050c56-a6ef-4283-b041-60539593a672/image.png)
 Kameran hallinta
 ![](https://www.lucidchart.com/publicSegments/view/77f49398-1098-4a9d-80f8-6974c98761dd/image.png)
 
