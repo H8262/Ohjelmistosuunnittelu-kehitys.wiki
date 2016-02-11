@@ -1,6 +1,6 @@
 # Dokumentista
 
-Tämä dokumentti esittelee PetCapsule Oy:n projektin kehittymistä, joka päivittyy viikoittain.
+Tämä dokumentti esittelee PetCapsule Oy:n projektin kehittymistä. Päivittyy viikoittain.
 
 
 
