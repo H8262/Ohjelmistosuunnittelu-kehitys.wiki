@@ -202,6 +202,9 @@ Sisäänkirjautuminen
 Kopin rekisteröiminen palveluun
 ![](https://www.lucidchart.com/publicSegments/view/a51dd8a8-ed83-4478-80f4-20c6d4588be7/image.png)
 
+Puhelun yhdistäminen
+![](https://www.lucidchart.com/publicSegments/view/dc3865f1-6608-4381-bb48-4fdb3cc7c6b8/image.png)
+
 ### Käyttötapaus 3
 
    Oikean kopin valinta PetCapsule sovelluksessa
