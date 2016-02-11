@@ -198,7 +198,11 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+Sisäänkirjautuminen
+![](https://www.lucidchart.com/publicSegments/view/7136c94c-72fc-48e3-a4c9-774da24a7d2f/image.png)
+
+Kopin rekisteröiminen palveluun
+![](https://www.lucidchart.com/publicSegments/view/7136c94c-72fc-48e3-a4c9-774da24a7d2f/image.png)
 
 ### Käyttötapaus 3
 
