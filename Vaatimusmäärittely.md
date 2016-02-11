@@ -197,13 +197,13 @@ ohjelmiston osa-alueita/lohkoja?
 ### Käyttötapaus 2
 
 Sisäänkirjautuminen
-![](https://www.lucidchart.com/publicSegments/view/7136c94c-72fc-48e3-a4c9-774da24a7d2f/image.png)
+![](https://www.lucidchart.com/publicSegments/view/2e53c294-2544-41e8-9c8e-9b756146616a/image.png)
 
 Kopin rekisteröiminen palveluun
-![](https://www.lucidchart.com/publicSegments/view/a51dd8a8-ed83-4478-80f4-20c6d4588be7/image.png)
+![](https://www.lucidchart.com/publicSegments/view/5186e381-bfc1-4bc7-8f2d-ebc9fd1b1afd/image.png)
 
 Puhelun yhdistäminen
-![](https://www.lucidchart.com/publicSegments/view/dc3865f1-6608-4381-bb48-4fdb3cc7c6b8/image.png)
+![](https://www.lucidchart.com/publicSegments/view/92790bbd-cfb1-40d9-96c9-22dc3bd107bd/image.png)
 
 ### Käyttötapaus 3
 
