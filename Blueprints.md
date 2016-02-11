@@ -8,4 +8,4 @@
 ![](https://www.lucidchart.com/publicSegments/view/a19832cf-7c03-47d4-b3be-c4da00eed7ff/image.png)
 
 ###PetCapsulen asennus
-![](https://www.lucidchart.com/publicSegments/view/15024962-a539-4bb7-bef2-67fa11245a20/image.png)
+![](https://www.lucidchart.com/publicSegments/view/86414e1e-abb5-4e3b-80a6-4404685a9ae6/image.png)
