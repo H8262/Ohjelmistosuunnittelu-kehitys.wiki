@@ -48,6 +48,6 @@ Käyttäjän syöttämää tunnusta ei löydy järjestelmän tiedoista. Virheilm
 
 Lopputulos
 
-Käyttäjä pääsee omaan profiiliinsa käsiksi, sekä voi käyttää sovellusta.
+Käyttäjä pääsee omaan profiiliinsa käsiksi, muokata tietojaan ja käyttää sovellusta muuten.
  
 Muut vaatimukset v1 Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek. 
