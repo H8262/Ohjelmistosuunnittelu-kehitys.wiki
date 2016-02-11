@@ -8,7 +8,7 @@ Kiitokset alkuperäisen tekijöille!
 ##Use Case - sisäänkirjautuminen
 
 Käyttäjä kirjautuu sisälle järjestelmään x:nnen kerran. 
-![](https://www.lucidchart.com/publicSegments/view/2e53c294-2544-41e8-9c8e-9b756146616a/image.png)
+![](https://www.lucidchart.com/publicSegments/view/7aa878b8-be8e-440d-b44d-6a55d98e9c1b/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
