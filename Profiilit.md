@@ -1,11 +1,3 @@
-## Persoona esimerkit:
-
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
-
-
 
 # Persoona 1
 
