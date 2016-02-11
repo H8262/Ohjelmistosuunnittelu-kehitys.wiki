@@ -202,7 +202,7 @@ Sisäänkirjautuminen
 ![](https://www.lucidchart.com/publicSegments/view/7136c94c-72fc-48e3-a4c9-774da24a7d2f/image.png)
 
 Kopin rekisteröiminen palveluun
-![](https://www.lucidchart.com/publicSegments/view/7136c94c-72fc-48e3-a4c9-774da24a7d2f/image.png)
+![](https://www.lucidchart.com/publicSegments/view/a51dd8a8-ed83-4478-80f4-20c6d4588be7/image.png)
 
 ### Käyttötapaus 3
 
