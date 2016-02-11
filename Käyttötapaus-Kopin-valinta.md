@@ -1,4 +1,5 @@
 # Kopin valinta PetCapsule -sovelluksen kautta
+![](https://www.lucidchart.com/publicSegments/view/f98835d0-b9a3-4195-b328-ceeae860e8a5/image.png)
 
 Käyttäjä valitsee haluamansa kopin PetCapsule -sovelluksen kautta, jos käyttäjällä on useampi kuin yksi lemmikki rekisteröity. Muussa tapauksessa kopin valintaa ei tarvitse tehdä.
 
