@@ -218,7 +218,7 @@ Lisälaitteen valinta PetCapsule sovelluksessa
 Yleinen hallinta
 ![](https://www.lucidchart.com/publicSegments/view/4d050c56-a6ef-4283-b041-60539593a672/image.png)
 Kameran hallinta
-![](https://www.lucidchart.com/publicSegments/view/7954c457-2f2b-48c3-8608-7ab7f623e2b5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/da65c75d-871e-4f02-93d3-0737121d3d7b/image.png)
 Ruokinta häiriö
 ![](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
 
