@@ -195,7 +195,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-[Use case sisäänkirjautuminen](Use case sisäänkirjautuminen)
+[Use case - sisäänkirjautuminen](Use case - sisäänkirjautuminen)
 
 Kopin rekisteröiminen palveluun
 ![](https://www.lucidchart.com/publicSegments/view/5186e381-bfc1-4bc7-8f2d-ebc9fd1b1afd/image.png)
