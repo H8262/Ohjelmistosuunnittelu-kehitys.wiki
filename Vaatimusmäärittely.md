@@ -218,7 +218,7 @@ Lisälaitteen valinta PetCapsule sovelluksessa
 Yleinen hallinta
 ![](https://www.lucidchart.com/publicSegments/view/4d050c56-a6ef-4283-b041-60539593a672/image.png)
 Kameran hallinta
-![](https://www.lucidchart.com/publicSegments/view/77f49398-1098-4a9d-80f8-6974c98761dd/image.png)
+![](https://www.lucidchart.com/publicSegments/view/7954c457-2f2b-48c3-8608-7ab7f623e2b5/image.png)
 
 ## Riskit  (Risks)
 
