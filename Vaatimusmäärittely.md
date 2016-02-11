@@ -219,6 +219,8 @@ Yleinen hallinta
 ![](https://www.lucidchart.com/publicSegments/view/4d050c56-a6ef-4283-b041-60539593a672/image.png)
 Kameran hallinta
 ![](https://www.lucidchart.com/publicSegments/view/7954c457-2f2b-48c3-8608-7ab7f623e2b5/image.png)
+Ruokinta häiriö
+![](https://www.lucidchart.com/publicSegments/view/ed8952a2-9a4f-4482-9737-1ed05a6c594c/image.png)
 
 ## Riskit  (Risks)
 
