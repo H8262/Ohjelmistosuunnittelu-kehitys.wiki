@@ -160,12 +160,12 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Ominaisuus 2 Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * PetCapsule-laatikossa on oltava videonäyttö
+  * Näyttö laatikossa, sekä kamera sovellusta käyttävässä laitteessa
   * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Testauksessa huomioitava resoluutio, näyttölaitteen kunto, sekä soveltuvuus
 
 ### Ominaisuus 3
 
