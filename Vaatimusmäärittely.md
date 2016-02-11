@@ -201,7 +201,7 @@ ohjelmiston osa-alueita/lohkoja?
 Kopin rekisteröiminen palveluun
 ![](https://www.lucidchart.com/publicSegments/view/5186e381-bfc1-4bc7-8f2d-ebc9fd1b1afd/image.png)
 
-[Use Case - Puhelun yhdistäminen](Use Case - Puhelun yhdistäminen)
+Puhelun yhdistäminen
 ![](https://www.lucidchart.com/publicSegments/view/92790bbd-cfb1-40d9-96c9-22dc3bd107bd/image.png)
 
 ### Käyttötapaus 3
