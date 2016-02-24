@@ -39,3 +39,5 @@ Käyttäjä on päässyt käsiksi haluamaansa koppiin ja sen lisälaitteisiin
 ### Käyttötiheys
 
 Joka kerta kun käyttäjä avaa PetCapsule -sovelluksen.
+
+![](https://www.lucidchart.com/publicSegments/view/90133789-6c2e-45c8-8fdc-a68705d1e3ed/image.png)
