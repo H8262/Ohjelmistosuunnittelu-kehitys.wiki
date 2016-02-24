@@ -20,14 +20,10 @@ PetCapsule Oy
 
 ## Sisältö
 
-Sisällysluettelo ?
-
 
 ## Johdatus
-  * Tämä on vaatimusmäärittely dokumentti PetCapsule tuotteeseen. [Mikä on tämän dokumentin tehtävä?]
-  * Tämä vaatimusmäärittely on PetCapsule tuotteeseen liittyvä dokumentti. [Mihin tämä dokumentti liittyy?]
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * Tämä on vaatimusmäärittely dokumentti PetCapsule tuotteeseen.
+  * Tämä vaatimusmäärittely on PetCapsule tuotteeseen liittyvä dokumentti.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
