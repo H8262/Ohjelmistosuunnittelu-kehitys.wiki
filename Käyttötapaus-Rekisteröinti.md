@@ -4,33 +4,30 @@
 
   * 25.2.2016 / 0.1	
   * PetCapsulen rekisteröinti
-  * Esim.
 	
 ### Käyttäjäroolit
 
-  * 
-  * 
+  * Käyttäjä Rekisteröi PetCapsulen PetCapsule palveluun.
 
 ### Esitiedot/ehdot	
-
+Käyttäjällä pitää olla ostettuna PetCapsule ja puhelin jolle voi ladata PetCapsule aplikaation. 
 
 
 ### Käyttötapauksen kuvaus
 
-  * 1   
-  * 2	
-  * 3	
-  * 4	
+  * 1   Käyttäjä lataa PetCapsule aplikaation puheliimeensa
+  * 2	Käyttäjä täydentää tiedot rekisteröitymistä varten ja lähettää ne PetCapsule palveluun
+  * 3	Käyttäjä saa viestin kun rekisteröityminen on valmis
 
 ### Poikkeukset
- 
+Jos aplikaatio ei asennu oikein tai ei muuten toimi käyttäjä ottaa yhteyden asiakaspalveluun.
+Jos rekisteröitymisen aikana tulee virhe eikä rekistöröityminen onnistu käyttäjä ottaa yhteyden asiakas palveluun.
 
-
-	
 ### Lopputulos	
-
+Käyttäjä on onnistuneesti rekisteröinyt PetCapsulen PetCapsule -palveluun
 
 ### Käyttötiheys
+Rekisteröitymisen käyttötiheys on korkea varsinkin lanseeraus päivänä ja jouluina.
 
 ### Sekvenssi kaavio
 
