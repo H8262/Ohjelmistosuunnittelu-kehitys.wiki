@@ -2,6 +2,7 @@
 #Ominaisuus: Puhelun muodostaminen
 
 Ominaisuuden vastuuhenkilö: Carita Tammelin
+
 Status (Ehdotus/Hyväksytty/Hylätty)
 
 ###Kuvaus
