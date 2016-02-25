@@ -1,6 +1,7 @@
 #Ominaisuus: Video-ominaisuus
 
 Ominaisuuden vastuuhenkilö: Carita Tammelin
+
 Status (Ehdotus/Hyväksytty/Hylätty)
 
 ###Kuvaus
