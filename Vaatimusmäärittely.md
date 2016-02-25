@@ -196,7 +196,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 Kopin rekisteröiminen palveluun
 
-[Puhelun yhdistäminen](Puhelun yhdistäminen)
+[Puhelun muodostaminen](Puhelun muodostaminen)
 
 ### Käyttötapaus 3
 
