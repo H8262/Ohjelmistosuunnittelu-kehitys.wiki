@@ -1,17 +1,17 @@
-#Ominaisuus: Sisäänkirjautuminen
+#Ominaisuus: Video-ominaisuus
 
 Ominaisuuden vastuuhenkilö: Carita Tammelin
 Status (Ehdotus/Hyväksytty/Hylätty)
 
 ###Kuvaus
 
-Kirjautuminen sisään PetCapsule-sovellukseen x:nnen kerran (ei ensimmäinen kerta). Käyttäjä syöttää tunnuksensa, sekä salasanansa järjestelmään. Järjestelmä hakee tiedot, vertaa niitä ja päästää käyttäjän sisään.
+Voit puhelun aikana katsella lemmikkisi tekemisiä laatikkoon asennetun kameran kautta. Myös lemmikkisi voi katsella sinua laatikossa olevalta näytöltä jos puhelimessasi on kamera. Ominaisuuden voi myös sulkea pois käytöstä. 
 
 ###Käyttötapaukset (Use Cases)
 
 Tätä käyttötapausta voidaan käyttää pohjana.
 
-  *[Use Case](Use case sisäänkirjautuminen)
+  * [Use Case](Puhelun muodostaminen)
 
 ###Alustavat käyttäjätarinat (User Storys)
 
