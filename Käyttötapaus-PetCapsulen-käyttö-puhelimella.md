@@ -3,7 +3,7 @@
 ###Laatija 	Joni Korkiakoski
 
   * 25.2.2016 / 0.1	
-  * PetCapsulen asennus
+  * PetCapsulen käyttö puhelimella
   * Esim.
 	
 ### Käyttäjäroolit
