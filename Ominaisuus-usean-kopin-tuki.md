@@ -10,7 +10,7 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 
 ### Käyttötapaukset (Use Cases)
 
-* [Käyttötapaus](Käyttötapaus Kopin valinta)
+* [Käyttötapaus kopin valinta](Käyttötapaus Kopin valinta)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
