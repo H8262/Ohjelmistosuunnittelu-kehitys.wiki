@@ -5,7 +5,7 @@ Status (Ehdotus/Hyväksytty/Hylätty)
 
 ###Kuvaus
 
-Puhelun muodostaminen puhelimeen asennettavan applikaation kautta PetCapsule-boxiin.
+Kirjautuminen sisään PetCapsule-sovellukseen x:nnen kerran (ei ensimmäinen kerta). Käyttäjä syöttää tunnuksensa, sekä salasanansa järjestelmään. Järjestelmä hakee tiedot, vertaa niitä ja päästää käyttäjän sisään.
 
 ###Käyttötapaukset (Use Cases)
 
@@ -13,12 +13,12 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
   *[Use Case](Use case sisäänkirjautuminen)
 
-Alustavat käyttäjätarinat (User Storys)
+###Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjänä haluan, että puhelun muodostaminen on helppoa, koska osaan silloin varmasti tehdä sen.
+Käyttäjänä haluan, että näen tunnukseni kirjoittaessani sen, koska silloin tiedän sen olevan oikein.
 Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
 
-Käyttöliittymänäkymä/mock
+###Käyttöliittymänäkymä/mock
 
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
