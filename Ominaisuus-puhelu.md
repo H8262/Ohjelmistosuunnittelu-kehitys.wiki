@@ -14,7 +14,7 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
  * [Use Case](Puhelun muodostaminen)
 
-Alustavat käyttäjätarinat (User Storys)
+###Alustavat käyttäjätarinat (User Storys)
 
     Käyttäjänä haluan, että puhelun muodostaminen on helppoa, koska osaan silloin varmasti tehdä sen.
     Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
