@@ -7,7 +7,6 @@ Käyttäjä valitsee haluamansa kopin PetCapsule -sovelluksen kautta, jos käytt
 
   * 11.2.2016 / 0.1	
   * Kopin valinta
-  * Esim. Asiakastietojen käsittelyprosessi.
 	
 ### Käyttäjäroolit
 
