@@ -1,1 +1,36 @@
 ![](https://www.lucidchart.com/publicSegments/view/aadc37f6-be0e-4fc7-b7bd-cddb1bb8eaba/image.png)
+
+Käyttäjä asentaa PetCapsulen käyttö kuntoon.
+
+###Laatija 	Joni Korkiakoski
+
+  * 25.2.2016 / 0.1	
+  * PetCapsulen asennus
+  * Esim.
+	
+### Käyttäjäroolit
+
+  * 
+  * 
+
+### Esitiedot/ehdot	
+
+
+
+### Käyttötapauksen kuvaus
+
+  * 1   
+  * 2	
+  * 3	
+  * 4	
+
+### Poikkeukset
+ 
+
+
+	
+### Lopputulos	
+
+
+### Käyttötiheys
+
