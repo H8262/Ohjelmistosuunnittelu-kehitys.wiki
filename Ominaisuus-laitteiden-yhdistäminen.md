@@ -1,5 +1,5 @@
 
-#Ominaisuus: Puhelun muodostaminen
+#Ominaisuus: Yhteyden ottaminen laatikkoon
 
 Ominaisuuden vastuuhenkilö: Carita Tammelin
 
