@@ -164,7 +164,24 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitava resoluutio, näyttölaitteen kunto, sekä soveltuvuus
 
-### Ominaisuus 3
+### Ominaisuus 2.2 Laitteiden yhdistäminen
+
+  * [Ominaisuuden kuvaus](Ominaisuus laitteiden yhdistäminen)
+  * Sovelluksen on oltava yhdistettynä oikeaan laatikkoon
+  * Laitteet on pystyttävä yhdistämään
+  * UI-Näkymä ?
+  * Testauksessa huomioitava soveltuvuus ja yhteys
+
+
+### Ominaisuus 2.3 Lemmikkitietojen muokkaus
+
+  * [Ominaisuuden kuvaus](Ominaisuus lemmikkitiedot)
+  * Sovelluksessa on oltava oma tili
+  * Sovellukseen on oltava yhdistettynä lemmikkejä/PetCapsule-laatikoita
+  * UI-Näkymä ?
+  * Testauksessa huomioitava verkkoyhteys, yhteensopivuus
+
+### Ominaisuus 3 
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
