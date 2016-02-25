@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Käyttäjä voi rekisteröidä tililleen useita koppeja ja 
+Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yhden tilin avulla.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,7 +15,7 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin valita kahden kopin välillä, koska minulla on 
+* Käyttäjänä haluan, että voin valita kahden kopin välillä, koska minulla on useita elukoita.
 
 
 ### Käyttöliittymänäkymä/mock
