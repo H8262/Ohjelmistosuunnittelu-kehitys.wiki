@@ -1,8 +1,8 @@
 
 #Ominaisuus: Puhelun muodostaminen
 
-    Ominaisuuden vastuuhenkilö: Carita Tammelin
-    Status (Ehdotus/Hyväksytty/Hylätty)
+Ominaisuuden vastuuhenkilö: Carita Tammelin
+Status (Ehdotus/Hyväksytty/Hylätty)
 
 ###Kuvaus
 
@@ -16,8 +16,8 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
 ###Alustavat käyttäjätarinat (User Storys)
 
-    Käyttäjänä haluan, että puhelun muodostaminen on helppoa, koska osaan silloin varmasti tehdä sen.
-    Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
+Käyttäjänä haluan, että puhelun muodostaminen on helppoa, koska osaan silloin varmasti tehdä sen.
+Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
 
 Käyttöliittymänäkymä/mock
 
