@@ -192,9 +192,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-[Use case - sisäänkirjautuminen](Use case - sisäänkirjautuminen)
+[Sisäänkirjautuminen](Use case - sisäänkirjautuminen)
 
-Kopin rekisteröiminen palveluun
+[Puhelu saapuu laatikkoon](Käyttötapaus puhelu laatikkoon)
 
 [Puhelun muodostaminen](Puhelun muodostaminen)
 
