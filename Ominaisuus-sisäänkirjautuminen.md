@@ -11,7 +11,7 @@ Puhelun muodostaminen puhelimeen asennettavan applikaation kautta PetCapsule-box
 
 Tätä käyttötapausta voidaan käyttää pohjana.
 
-    *[Use Case](Use case sisäänkirjautuminen)
+  *[Use Case](Use case sisäänkirjautuminen)
 
 Alustavat käyttäjätarinat (User Storys)
 
