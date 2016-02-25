@@ -15,7 +15,7 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
 ###Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjänä haluan, että näen tunnukseni kirjoittaessani sen, koska silloin tiedän sen olevan oikein.
+Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. 
 Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
 
 ###Käyttöliittymänäkymä/mock
