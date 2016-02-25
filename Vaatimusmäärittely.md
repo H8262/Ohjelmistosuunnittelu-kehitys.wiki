@@ -158,6 +158,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Ominaisuus 2 Videopuhelu
 
+  * [Ominaisuuden kuvaus](Ominaisuus video)
   * PetCapsule-laatikossa on oltava videonäyttö
   * Näyttö laatikossa, sekä kamera sovellusta käyttävässä laitteessa
   * UI-Näkymä ?
