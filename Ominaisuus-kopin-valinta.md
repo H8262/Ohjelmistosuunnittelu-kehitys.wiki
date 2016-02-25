@@ -1,11 +1,11 @@
 # Ominaisuus kopin valinta
 
 * Ominaisuuden vastuuhenkilö: Timo Heinonen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Jos käyttäjällä on rekisteröitynä useampi kuin yksi koppi, voidaan valita mitä koppia halutaan käyttää.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,8 +15,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan, että 
 #3
 
 ### Käyttöliittymänäkymä/mock
