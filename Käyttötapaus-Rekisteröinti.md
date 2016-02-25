@@ -31,3 +31,7 @@
 
 
 ### Käyttötiheys
+
+### Sekvenssi kaavio
+
+![](https://www.lucidchart.com/publicSegments/view/8777a238-6537-4902-b1ab-79b6b55fe15c/image.png)
