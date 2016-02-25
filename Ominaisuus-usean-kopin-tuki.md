@@ -20,12 +20,12 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+Ehkä joskus lisätään
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* 
+* Sovelluksen tulee tukea useita PetCapsuleita
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
