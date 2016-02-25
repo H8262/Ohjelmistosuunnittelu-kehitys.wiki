@@ -25,13 +25,11 @@ Jos käyttäjällä on rekisteröitynä useampi kuin yksi koppi, voidaan valita 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
