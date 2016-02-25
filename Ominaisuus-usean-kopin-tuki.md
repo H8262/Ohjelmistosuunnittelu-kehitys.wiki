@@ -1,11 +1,11 @@
-# Ominaisuus kopin valinta
+# Ominaisuus usean kopin tuki
 
 * Ominaisuuden vastuuhenkilö: Timo Heinonen
 * Ehdotus
 
 ### Kuvaus
 
-Jos käyttäjällä on rekisteröitynä useampi kuin yksi koppi, voidaan valita mitä koppia halutaan käyttää.
+Käyttäjä voi rekisteröidä tililleen useita koppeja ja 
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,8 +15,8 @@ Jos käyttäjällä on rekisteröitynä useampi kuin yksi koppi, voidaan valita 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että 
-#3
+* Käyttäjänä haluan, että voin valita kahden kopin välillä, koska minulla on 
+
 
 ### Käyttöliittymänäkymä/mock
 
