@@ -1,4 +1,3 @@
-![](https://www.lucidchart.com/publicSegments/view/80fe7322-57ad-4ba7-81a8-7824fe878e9f/image.png)
 
 ## Lisälaitteen hallinta
 
