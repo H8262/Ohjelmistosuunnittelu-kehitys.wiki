@@ -24,6 +24,7 @@ Jos netti ei toimi silloin kuva ei näy. Jos kuitenkin netti toimii kunnolla eik
 Lopputulos
 
 Käyttäjä näkee hyvin kopin kameran kuvan laitteellaan
+
 Käyttötiheys
 
 Käyttötiheys riippuu kokonaan käyttäjästä.
