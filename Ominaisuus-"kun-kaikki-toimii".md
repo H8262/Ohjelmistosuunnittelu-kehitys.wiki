@@ -14,7 +14,7 @@ Millä tavalla laitteen kuuluisi toimia kun kaikki on oikein.
 
 ### Käyttöliittymänäkymä/mock
 
-Ehkä joskus lisätään
+    Ehkä joskus lisätään
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
