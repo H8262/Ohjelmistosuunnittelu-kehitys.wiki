@@ -12,15 +12,15 @@ Millä tavalla laitteen kuuluisi toimia kun kaikki on oikein.
 
     Käyttäjänä haluan, että kaikki toimii mahdollisiman vähällä vaivalla.
 
-## Käyttöliittymänäkymä/mock
+### Käyttöliittymänäkymä/mock
 
 Ehkä joskus lisätään
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
     PetCapsulen pitäisi toimia ilman hoito toimenpiteitä
-Testauksessa huomioitavaa:
+###Testauksessa huomioitavaa:
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
-Aikataulu/Roadmap
+###Aikataulu/Roadmap
