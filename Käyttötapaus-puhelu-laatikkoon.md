@@ -23,11 +23,9 @@ Käyttötapauksen kuvaus
 Jos netti ei toimi silloin kuva ei näy. Jos kuitenkin netti toimii kunnolla eikä kuva näy niin silloin PetCapsulen huoltoon tulee olla yhteydessä.
 
 **Lopputulos**
-
 Käyttäjä näkee hyvin kopin kameran kuvan laitteellaan
 
 **Käyttötiheys**
-
 Käyttötiheys riippuu kokonaan käyttäjästä.
 
 **Sekvenssi kaavio**
