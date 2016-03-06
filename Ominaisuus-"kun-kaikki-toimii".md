@@ -1,18 +1,18 @@
-Ominaisuus oletus asetus
+# Ominaisuus oletus asetus
 
     Ominaisuuden vastuuhenkilö: Akseli Koskela
 
-Kuvaus
+##Kuvaus
 
 Millä tavalla laitteen kuuluisi toimia kun kaikki on oikein.
-Käyttötapaukset (Use Cases)
+## Käyttötapaukset (Use Cases)
 [Käyttötapaus](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
 
-Alustavat käyttäjätarinat (User Storys)
+## Alustavat käyttäjätarinat (User Storys)
 
     Käyttäjänä haluan, että kaikki toimii mahdollisiman vähällä vaivalla.
 
-# Käyttöliittymänäkymä/mock
+## Käyttöliittymänäkymä/mock
 
 Ehkä joskus lisätään
 
