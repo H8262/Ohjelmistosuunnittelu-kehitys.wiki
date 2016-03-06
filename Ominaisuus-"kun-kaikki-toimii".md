@@ -6,16 +6,16 @@ Kuvaus
 
 Millä tavalla laitteen kuuluisi toimia kun kaikki on oikein.
 Käyttötapaukset (Use Cases)
-
-    [Käyttötapaus](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
+[Käyttötapaus](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
 
 Alustavat käyttäjätarinat (User Storys)
 
     Käyttäjänä haluan, että kaikki toimii mahdollisiman vähällä vaivalla.
 
-Käyttöliittymänäkymä/mock
+# Käyttöliittymänäkymä/mock
 
 Ehkä joskus lisätään
+
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
     PetCapsulen pitäisi toimia ilman hoito toimenpiteitä
