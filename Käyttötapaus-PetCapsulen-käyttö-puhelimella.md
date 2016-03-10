@@ -8,26 +8,25 @@
 	
 ### Käyttäjäroolit
 
-  * 
-  * 
+  * Käyttäjä
 
 ### Esitiedot/ehdot	
 
-
+Älypuhelin jossa PetCapsule appsi.
 
 ### Käyttötapauksen kuvaus
 
-  * 1   
-  * 2	
-  * 3	
-  * 4	
+  * 1   Lataa appsi älypuhelimeen.
+  * 2	Kirjaudu sisään.
 
 ### Poikkeukset
  
-
+Ei pysty asentaa siihen älypuhelin malliin.
 
 	
 ### Lopputulos	
-
+PetCapsulen käyttö älypuhelimen kautta.
 
 ### Käyttötiheys
+
+Niin usein kuin käyttäjä haluaa lemmikkiään seurata.
