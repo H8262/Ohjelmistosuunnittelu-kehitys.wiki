@@ -18,10 +18,9 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
 
 ### Käyttötapauksen kuvaus
 
-  * 1   
-  * 2	
-  * 3	
-  * 4	
+  * 1   Käyttäjä valitsee jonki esiasennus vaihtoehdon.
+  * 2	Käyttäjä asentaa lisälaitteet.
+  * 3	Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
 
 ### Poikkeukset
  
