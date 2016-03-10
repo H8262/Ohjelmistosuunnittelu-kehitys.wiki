@@ -23,12 +23,10 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
   * 3	Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
 
 ### Poikkeukset
- 
-
-ei oo :dancer: 
+ Yhteys asiakas palveluun.
 	
 ### Lopputulos	
-
+PetCapsule on asennettuna ja toiminta kuntoisena.
 
 ### Käyttötiheys
-
+Asennuksen tarvitsee tehdä kerran.
