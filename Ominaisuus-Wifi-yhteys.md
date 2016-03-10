@@ -16,37 +16,27 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Simo Selin haluaa pitää rotu koiransa ruoka ajan säännöllisenä joten hän voi verkko yhteyden kautta ruokkia koiransa.
+*Jamppa K. Ukka pystyy näkemään ferrettejänäs vaikkain on sairaalassa vuoteen omana. 
 #3
-
-### Käyttöliittymänäkymä/mock
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* WiFi antenni on korkealaautinen ja video stiimin lähetys onnistuu hyvin.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Video striimin yhdistäminen saa kestää enintään < 30.0 s
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Video striimin video on oltava H.264 formaatissa
+* Äänen on oltava mp3 formaatissa
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
 
 
 
