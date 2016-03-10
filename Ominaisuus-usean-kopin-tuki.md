@@ -20,7 +20,7 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 
 ### Käyttöliittymänäkymä/mock
 
-![](http://imgur.com/rEmFFa7)
+![](http://i.imgur.com/rEmFFa7.png)
 Painamalla kuvaa päästään elukan profiiliin
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
