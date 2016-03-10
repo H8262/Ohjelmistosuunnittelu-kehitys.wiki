@@ -12,7 +12,6 @@ WiFi yhteydellä yhdistetään PetCapsule -laite PetCapsule -palveluun, jota kau
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Käyttötapaus Asennus](Käyttötapaus Asennus)
-* [Use Case 1](link to use case)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
