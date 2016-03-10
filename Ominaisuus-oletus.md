@@ -14,7 +14,7 @@
 
 ### Käyttöliittymänäkymä/mock
 
-    [](http://imgur.com/os5JegJ.png)
+    ![](http://imgur.com/os5JegJ.png)
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
