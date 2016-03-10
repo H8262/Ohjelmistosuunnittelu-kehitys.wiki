@@ -25,7 +25,7 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
 ### Poikkeukset
  
 
-
+ei oo :dancer: 
 	
 ### Lopputulos	
 
