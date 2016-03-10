@@ -14,6 +14,7 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
 
 ### Esitiedot/ehdot	
 
+Käyttäjällä pitää olla WiFi yhteys.
 
 
 ### Käyttötapauksen kuvaus
