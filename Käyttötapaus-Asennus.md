@@ -10,8 +10,7 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
 	
 ### Käyttäjäroolit
 
-  * 
-  * 
+  * Käyttäjä
 
 ### Esitiedot/ehdot	
 
