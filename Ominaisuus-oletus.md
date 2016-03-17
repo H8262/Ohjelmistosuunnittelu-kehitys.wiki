@@ -16,7 +16,7 @@
 
 ![](http://i.imgur.com/u4dEqhL.png)
 
-Ja vielä [linkki](https://www.fluidui.com/editor/live/preview/p_n9So0uybU5VOUMVrbhFEIv26DcbEWE1Z.1458205794125), jossa napitki toimii. 
+Ja vielä [linkki](https://www.fluidui.com/editor/live/preview/p_n9So0uybU5VOUMVrbhFEIv26DcbEWE1Z.1458213745212), jossa napitki toimii. 
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
