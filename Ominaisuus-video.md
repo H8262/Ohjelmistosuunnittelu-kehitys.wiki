@@ -21,7 +21,7 @@ Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virki
 
 ###Käyttöliittymänäkymä/mock
 
-![](https://ninjamock.com/s/WDDMS)
+!(https://ninjamock.com/s/WDDMS)
 ![](http://i.imgur.com/TLl5sGh.png)
 
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
