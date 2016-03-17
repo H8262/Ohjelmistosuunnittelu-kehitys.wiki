@@ -18,6 +18,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Matias Moilasella on kaiken karvaisia eksoottisia eläimiä joten hän tarvitsee useamman PetCapsulen. PetCapsule tilin avulla hän voi hallita kaikkia PetCapsuleita omalta älypuhelimeltaan.
 * Simo Selin on ostanut kahdelle koirallensa omat PetCapsulet. PetCapsule tilillänsä hän pystyy kumpaakin seuraamaan ja hän pystyy kustomoimaan tilin PetCapsule sivut vastaamaan kummankin koiran tarpeita.
 
+### Mockup
+[Mockup - Fluidui](https://www.fluidui.com/editor/live/preview/p_uwOU6UbFbAWImDE0aOUPmKhgro9SUeUh.1458217067713)
+
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Monen puhelin mallin tuki.
