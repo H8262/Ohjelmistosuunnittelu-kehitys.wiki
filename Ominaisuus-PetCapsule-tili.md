@@ -1,0 +1,44 @@
+# Ominaisuus PetCapsule tili
+* Ominaisuuden vastuuhenkilö: Joni Korkiakoski
+* Status (Ehdotus/Hyväksytty/Hylätty)
+
+### Kuvaus
+PetCapsule tilillä voi hallita useampaa PetCapsulea jos useamman on ostanut. 
+
+
+### Käyttötapaukset (Use Cases)
+
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
+* [Käyttötapaus Rekisteröinti](Käyttötapaus Rekisteröinti)
+
+
+### Alustavat käyttäjätarinat (User Storys)
+
+* Matias Moilasella on kaiken karvaisia eksoottisia eläimiä joten hän tarvitsee useamman PetCapsulen. PetCapsule tilin avulla hän voi hallita kaikkia PetCapsuleita omalta älypuhelimeltaan. 
+*Simo Selin on ostanut kahdelle koirallensa omat PetCapsulet. PetCapsule tilillänsä hän pystyy kumpaakin seuraamaan ja hän pystyy kustomoimaan tilin PetCapsule sivut vastaamaan kummankin koiran tarpeita. 
+#3
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Monen puhelin mallin tuki.
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Selkeä ja helppokäyttöinen käyttöliittymä.
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Maksimi määrä PetCapsuleja yhdellä tilillä 7 laitetta.
+* Samaa PetCapsulea ei voi liittää moneen tiliin.
+
+
+### Testauksessa huomioitavaa:
+
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+
+
+
+
+
+
