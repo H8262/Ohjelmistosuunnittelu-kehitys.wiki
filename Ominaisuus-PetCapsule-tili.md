@@ -20,6 +20,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mockup
 [Mockup - Fluidui](https://www.fluidui.com/editor/live/preview/p_uwOU6UbFbAWImDE0aOUPmKhgro9SUeUh.1458217067713)
+![](https://raw.githubusercontent.com/H8262/Ohjelmistosuunnittelu-kehitys/master/mockup.PNG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
