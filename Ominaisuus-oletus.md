@@ -20,7 +20,7 @@ Ja vielä [linkki](https://www.fluidui.com/editor/live/preview/p_n9So0uybU5VOUMV
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-    PetCapsulen pitäisi toimia ilman hoito toimenpiteitä
+    Käyttäjä voi säätää ruuan sekä veden määrää, sekä hallita lämpötilaa kopissa.
 ###Testauksessa huomioitavaa:
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
