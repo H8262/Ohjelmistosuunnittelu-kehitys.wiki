@@ -26,12 +26,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
-* 
+* Värisokea tila.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Video striimin video on oltava H.264 formaatissa
-* Äänen on oltava mp3 formaatissa
+* 
+* 
 
 
 ### Testauksessa huomioitavaa:
