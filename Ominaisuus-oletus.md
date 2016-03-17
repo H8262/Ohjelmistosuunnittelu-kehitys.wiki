@@ -14,7 +14,7 @@
 
 ### Käyttöliittymänäkymä/mock
 
-![](http://i.imgur.com/zKwWuQj.png)
+![](http://i.imgur.com/u4dEqhL.png)
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
