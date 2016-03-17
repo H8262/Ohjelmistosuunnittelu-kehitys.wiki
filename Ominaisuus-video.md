@@ -21,9 +21,11 @@ Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virki
 
 ###Käyttöliittymänäkymä/mock
 
-[Mockup]https://ninjamock.com/s/WDDMS
+
 ![](http://i.imgur.com/TLl5sGh.png)
 
+
+https://ninjamock.com/s/WDDMS
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
