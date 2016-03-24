@@ -22,7 +22,7 @@ Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Om
 **Alkutilanne (Pre-state):**
 
     Kamera käynnistetty ja yhteys kunnossa.
-** Testiaskeleet (Test Steps)**
+**Testiaskeleet (Test Steps)**
 
      Kameraa liikutellaan eri suuntiin eri aikoja.
      Mittaa vasteaika käskystä kameran liikahtamiseen.
