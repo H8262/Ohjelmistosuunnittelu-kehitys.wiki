@@ -19,7 +19,7 @@ Ettei herkkutykin herkku vahingoita elukkaa, kun herkkutykillä ammutaan
 ### Linkit
 
   * Vaatimus: [REQID10202]() Herkkutykin ampuma herkku ei saa ampua yli 1 m/s.   
-  * Käyttötapaus: [UC12345]()
+  * Käyttötapaus: [Lisälaitteen hallinta](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/K%C3%A4ytt%C3%B6tapaus%20Lis%C3%A4laitteen%20hallinta)
   * Ominaisuus: [Lisälaitteen hallinta](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-Lis%C3%A4laitteet)
 
 ### Alkutilanne (Pre-state): 
