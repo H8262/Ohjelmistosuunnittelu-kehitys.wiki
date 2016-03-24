@@ -12,8 +12,8 @@ Testin kuvaus
 
 Kameran tulee kääntyä 1.5s viiveellä siitä, kun käyttäjä on laittanut päätteltään käskyn.
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kameran liikuttamiseen käytettävään aikaan. Kameran liikuttaminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-Linkit
+    Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kameran liikuttamiseen käytettävään aikaan. Kameran liikuttaminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+    Linkit
 
     Vaatimus: Kameran liikuttaminen; kameran pitää liikkua 1.5s viiveellä.
     Käyttötapaus: Kameran hallinta
