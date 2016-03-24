@@ -28,9 +28,9 @@ Uusimmat versiot Android, iOS ja Windows alustoista käytettävissä, PetCapsule
 ### Testiaskeleet (Test Steps)
 
 Testataan PetCapsule appsin asennusta eri asetuksilla seuraavilla askeleilla
-1.Ladataan PetCapsule asennus paketti laitteelle
-2.Aloitetaan asennus
-3.Lopetetaan asennus
+ 1. Ladataan PetCapsule asennus paketti laitteelle
+ 2. Aloitetaan asennus
+ 3. Lopetetaan asennus
 
 ### Huomioitava testin aikana
 
@@ -43,5 +43,6 @@ Testataan PetCapsule appsin asennusta eri asetuksilla seuraavilla askeleilla
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Laite ja appsi toimii normaalisti asennuksen jälkeen
+PASS Laite ja appsi toimii normaalisti asennuksen jälkeen.
+
 FAIL Laite ja appsi eivät toimi normaalisti asennuksen jälkeen.
