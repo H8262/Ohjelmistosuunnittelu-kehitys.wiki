@@ -28,9 +28,9 @@ Palvelu normaali tilassa, tunnus luotu, ajastin käytettävissä, kuormitusgener
 ### Testiaskeleet (Test Steps)
 
 Testataan seuraavat askeleet kuormitusasteilla 35% 65% ja 80%
-1.Aseta kuormitusaste
-2.Ota kirjautumiseen kuluva aika
-3.Kirjaudu ulos
+ 1. Aseta kuormitusaste
+ 2. Ota kirjautumiseen kuluva aika
+ 3. Kirjaudu ulos
 
 ### Huomioitava testin aikana
 
