@@ -21,8 +21,11 @@ Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Om
 
 **Alkutilanne (Pre-state):**
 
-    Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kamera kiinnitetty, ajanmittaus mahdollista
-    Testiaskeleet (Test Steps)
+    Kamera käynnistetty ja yhteys kunnossa.
+** Testiaskeleet (Test Steps)**
+     Kameraa liikutellaan eri suuntiin eri aikoja.
+     Mittaa vasteaika käskystä kameran liikahtamiseen.
+ 
 
 **Huomioitava testin aikana**
 
@@ -31,9 +34,9 @@ Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Om
 
 **Testin lopputilanne (End-State)**
 
-
+    Kamera kääntyi annettujen aikojen sisällä.
     Kuva näkyi koko ajan.
 
 **Testin "tuomio"/tulos (Pass/Fail Criteria):**
 
-    PASS Kameran kääntymiseen kului aikaa =< 3 sekuntia FAIL Kääntymiseen kului aikaa > 3 sekuntia
+    PASS Kameran kääntymisen vasteaika =< 1.5 sekuntia FAIL Kääntymiseen kului aikaa > 1.5 sekuntia
