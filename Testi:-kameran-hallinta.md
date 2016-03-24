@@ -24,12 +24,6 @@ Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Om
     Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kamera kiinnitetty, ajanmittaus mahdollista
     Testiaskeleet (Test Steps)
 
-**Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%**
-
-    Aseta palvelun kuormitus
-    Mittaa kameran kääntymiseen kuluva aika
-    Lopeta palvelun käyttö
-
 **Huomioitava testin aikana**
 
     Huomioi: Käytön aikana kuva ei häviä/välky/vääristy.
