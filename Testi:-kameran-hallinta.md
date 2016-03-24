@@ -21,8 +21,8 @@ Linkit
 
 Alkutilanne (Pre-state):
 
-Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kamera kiinnitetty, ajanmittaus mahdollista
-Testiaskeleet (Test Steps)
+    Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kamera kiinnitetty, ajanmittaus mahdollista
+    Testiaskeleet (Test Steps)
 
 esim Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
