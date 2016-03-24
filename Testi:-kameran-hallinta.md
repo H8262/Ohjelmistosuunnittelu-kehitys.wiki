@@ -13,7 +13,7 @@
     Kameran tulee kääntyä 1.5s viiveellä siitä, kun käyttäjä on laittanut päätteltään käskyn.
 
     Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kameran liikuttamiseen käytettävään aikaan. Kameran liikuttaminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-    Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-kameran-hallinta)
+Linkit [Linkkiä](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-kameran-hallinta)
 
     Vaatimus: Kameran liikuttaminen; kameran pitää liikkua 1.5s viiveellä.
     Käyttötapaus: Kameran hallinta
@@ -40,6 +40,6 @@
 
     Kuva näkyi koko ajan.
 
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+**Testin "tuomio"/tulos (Pass/Fail Criteria):**
 
-PASS Kameran kääntymiseen kului aikaa =< 3 sekuntia FAIL Kääntymiseen kului aikaa > 3 sekuntia
+    PASS Kameran kääntymiseen kului aikaa =< 3 sekuntia FAIL Kääntymiseen kului aikaa > 3 sekuntia
