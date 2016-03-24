@@ -44,5 +44,5 @@ Testataan seuraavat askeleet kuormitusasteilla 35% 65% ja 80%
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kirjaantumiseen kului aikaa 5 sekuntia tai vähemmän.
+FAIL Kirjaantumiseen kului aikaa enemmän kuin 5 sekuntia.
