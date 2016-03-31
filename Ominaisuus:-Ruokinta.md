@@ -1,10 +1,10 @@
 Ominaisuus ruokintahäiriön korjaus
 
-Ominaisuuden vastuuhenkilö: Akseli Koskela
+ Ominaisuuden vastuuhenkilö: Akseli Koskela
 
 Kuvaus
 
-Millä tavalla laitteen kuuluisi toimia kun laite ei anna ruokaa elukalle.
+ Millä tavalla laitteen kuuluisi toimia kun laite ei anna ruokaa elukalle.
 
 Käyttötapaukset (Use Cases)
 
