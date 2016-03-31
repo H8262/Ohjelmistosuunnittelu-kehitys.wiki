@@ -66,10 +66,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 * Blue Print-kuva ?
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku puhelun muodostaminen [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+* Asiakas ottaa yhteyden puhelimestaan PetCapsule-laatikkoonsa.
+
+![](https://www.lucidchart.com/publicSegments/view/daee349b-15c7-4f8f-8a19-20ebb0d95755/image.png)
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
