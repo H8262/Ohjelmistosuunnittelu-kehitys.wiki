@@ -4,10 +4,6 @@
   * Testitapauksen hyväksyjä:
   * Luontipvm : 24.03.2016
 
-### Päivityshistoria
-
-*
-
 ### Testin kuvaus
 
 PetCapsule appsi asennetaan yleisimmille mobiili alustoille.
