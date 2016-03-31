@@ -1,12 +1,12 @@
 # Dokumentista
 
-Tämä dokumentti esittelee PetCapsule Oy:n projektin kehittymistä. Päivittyy viikoittain.
+Tämä dokumentti esittelee PetCapsule Oy:n projektin kehittymistä. Päivittyy silloin tällöin.
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## RyhmänB3-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1
 
 ### Materiaalin luokittelu
 
@@ -14,7 +14,7 @@ Julkinen
 
 ### Oikeudet
 
-PetCapsule Oy
+Ryhmä B3
 
 
 
@@ -27,51 +27,18 @@ PetCapsule Oy
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Pystyy pitämään yhteyttä lemmikkiin matkoillakin.
+  * Jarmo haluaa lemmikkiään.
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Narsu
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
-### Aikataulu
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
-
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+  * Opiskelijat
 
 
-### Sidosryhmät (Stakeholders)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
-
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
 
 Tunnistetut asiakasprofiilit 
 
@@ -87,23 +54,7 @@ Tunnistetut asiakasprofiilit
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
-## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
@@ -210,18 +161,7 @@ Kameran hallinta
 Ruokinta häiriö
 ![](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
 
-## Riskit  (Risks)
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ## Yleiset vaatimukset (Functional Requirements)
 
@@ -269,57 +209,6 @@ Ruokinta häiriö
 
    * Linkit prototyyppi ympäristöön
    * Tarvittavat tiedot prototyypin tarkasteluun
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
-
-
-
-### Luokkaehdokkaat (Class proposal)
-
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Luokkamalli (Class Diagram)
-
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
-### Toiminta kuvaus (Sequence Diagram)
-
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
-### Sijoittelunäkymä (Deployment diagram
-
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
-
-
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
 ##  Julkaisusuunnitelma ja priorisointi
