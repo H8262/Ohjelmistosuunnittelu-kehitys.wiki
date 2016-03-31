@@ -151,18 +151,16 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 [Oikean kopin valinta PetCapsule sovelluksessa](Käyttötapaus Kopin valinta)
 
-[Lisälaitteen valinta/hallinta PetCapsule sovelluksessa](Käyttötapaus Lisälaitteen Hallinta)
-
-["Herkkutykki"- laitteen käyttö](Käyttötapaus herkkutykin käyttö)
+Lisälaitteen valinta PetCapsule sovelluksessa
+![](https://www.lucidchart.com/publicSegments/view/e5a3adf4-d843-4ff7-9f45-44b0466c042b/image.png)
+"Herkkutykki"- laitteen käyttö
+![](https://www.lucidchart.com/publicSegments/view/e882acf8-c81e-463a-993d-66a57fb7ef45/image.png)
 
 
 ### Käyttötapaus 4
-Perus tilanne
-![](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
-Kameran hallinta
-![](https://www.lucidchart.com/publicSegments/view/da65c75d-871e-4f02-93d3-0737121d3d7b/image.png)
-Ruokinta häiriö
-![](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
+[Oletus tilanne](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
+[Kameran hallinta](https://www.lucidchart.com/publicSegments/view/da65c75d-871e-4f02-93d3-0737121d3d7b/image.png)
+[Ruokinta häiriö](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
 
 
 
@@ -199,51 +197,15 @@ Ruokinta häiriö
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Käytettävyys
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
 # Käyttöliittymä prototyyppi
 
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+   * Prototyuypit löytyvät ominaisuuksita.
 
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
-
-
-Toiminnallisuudet ja toteuttamisjärjestys
-
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
-
-
-### Priorisointi 
-
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardit ja lähteet
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Lähteet
 
 # Lähteitä
 
