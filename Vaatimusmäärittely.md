@@ -28,7 +28,7 @@ Ryhmä B3
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
   * Pystyy pitämään yhteyttä lemmikkiin matkoillakin.
-  * Jarmo haluaa lemmikkiään.
+  * Käyttäjä haluaa lemmikkiään.
 
 ### Tilaaja
 
