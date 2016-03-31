@@ -1,27 +1,27 @@
-Ominaisuus ruokintahäiriön korjaus
+**Ominaisuus ruokintahäiriön korjaus**
 
     Ominaisuuden vastuuhenkilö: Akseli Koskela
 
-Kuvaus
+**Kuvaus**
 
     Millä tavalla laitteen kuuluisi toimia kun laite ei anna ruokaa elukalle.
 
-Käyttötapaukset (Use Cases)
+**Käyttötapaukset (Use Cases)**
 
     [Käyttötapaus](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
 
-Alustavat käyttäjätarinat (User Storys)
+**Alustavat käyttäjätarinat (User Storys)**
 
     Käyttäjä haluaa, saada laitteen ruokintapuolelle tulleen häiriön mahdollisimman nopeasti kuntoon.
 
-Käyttöliittymänäkymä/mock
+**Käyttöliittymänäkymä/mock**
 
     Ei mokkia.
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+**Ominaisuuteen liittyvät toiminnalliset vaatimukset**
 
     Käyttäjän pitää voida korjata itsenäisesti pienimuotoiset häiriöt ruokintapuolelta.
 
-Testauksessa huomioitavaa:
+**Testauksessa huomioitavaa:**
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
