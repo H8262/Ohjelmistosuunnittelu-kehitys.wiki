@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yhden tilin avulla.
+Käyttäjä voi rekisteröidä tililleen useita lisälaitteita ja hallinnoida niitä.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,7 +15,7 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin valita kahden kopin välillä, koska minulla on useita elukoita.
+* Käyttäjänä haluan, että voin valita useita lisälaitteita, koska elukkani pitää niistä.
 
 
 ### Käyttöliittymänäkymä/mock
@@ -25,8 +25,7 @@ https://www.fluidui.com/editor/live/preview/p_QTImuFTvx663qoT8pw6TdHgLDD3tllwQ.1
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Sovelluksen tulee tukea useita PetCapsuleita
-
+* Sovelluksen tulee tukea useita lisälaitteita
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 
