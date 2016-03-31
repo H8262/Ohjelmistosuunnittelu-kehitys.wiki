@@ -4,24 +4,24 @@ Ominaisuus ruokintahäiriön korjaus
 
 Kuvaus
 
- Millä tavalla laitteen kuuluisi toimia kun laite ei anna ruokaa elukalle.
+    Millä tavalla laitteen kuuluisi toimia kun laite ei anna ruokaa elukalle.
 
 Käyttötapaukset (Use Cases)
 
-[Käyttötapaus](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
+    [Käyttötapaus](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
+
 Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjä haluaa, saada laitteen ruokintapuolelle tulleen häiriön mahdollisimman nopeasti kuntoon.
+    Käyttäjä haluaa, saada laitteen ruokintapuolelle tulleen häiriön mahdollisimman nopeasti kuntoon.
 
 Käyttöliittymänäkymä/mock
 
-Ei mokkia.
+    Ei mokkia.
+
 Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Käyttäjän pitää voida korjata itsenäisesti pienimuotoiset häiriöt ruokintapuolelta.
+    Käyttäjän pitää voida korjata itsenäisesti pienimuotoiset häiriöt ruokintapuolelta.
 
 Testauksessa huomioitavaa:
 
-Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
-Aikataulu/Roadmap
+    Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
