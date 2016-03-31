@@ -41,7 +41,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Testitapaukset
 
-*[Testitapaus PetCapsule Appsi](PetCapsule Appsi)
+* [Testitapaus PetCapsule Appsi](PetCapsule Appsi)
 
 
 
