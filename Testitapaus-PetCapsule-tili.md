@@ -4,10 +4,6 @@
   * Testitapauksen hyväksyjä:
   * Luontipvm : 24.03.2016
 
-### Päivityshistoria
-
-*
-
 ### Testin kuvaus
 
 Kirjautuminen alle 80% kuormituksella ei saa ylittää 5s.
