@@ -17,9 +17,9 @@ Tarkista että video-ominaisuus toimii vähintään 3G-yhteydellä.
 Tarkistetaan, että alhainen nettiyhteys ei vaikuta liiaksi videon laatuun, sekä yhteyden muodostamiseen. Vaikutus testataan eri tasoisilla yhteyksillä.
 
 
-    Vaatimus: REQID10202 Videopuhelu 
-    Käyttötapaus: UC12345
-    Ominaisuus: XXXXX
+    Vaatimus: REQID12222 Videopuhelu on laadukas 3G-yhteydellä
+    Käyttötapaus: UC1444
+    Ominaisuus: Videopuhelu
 
 ###Alkutilanne (Pre-state):
 
