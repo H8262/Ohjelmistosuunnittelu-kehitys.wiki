@@ -152,6 +152,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 [Oikean kopin valinta PetCapsule sovelluksessa](Käyttötapaus Kopin valinta)
 
 [Lisälaitteen valinta/hallinta PetCapsule sovelluksessa](Käyttötapaus Lisälaitteen Hallinta)
+
 ["Herkkutykki"- laitteen käyttö](Käyttötapaus Herkkutykin käyttö)
 
 ### Käyttötapaus 4
