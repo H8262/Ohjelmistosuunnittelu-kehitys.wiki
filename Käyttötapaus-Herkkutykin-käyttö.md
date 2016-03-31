@@ -2,7 +2,7 @@
 ## Herkkutykin käyttö
 Käyttäjä käyttää "Herkkutykki" lisälaitetta
 
-![](https://www.lucidchart.com/publicSegments/view/80fe7322-57ad-4ba7-81a8-7824fe878e9f/image.png)
+![](https://www.lucidchart.com/publicSegments/view/e882acf8-c81e-463a-993d-66a57fb7ef45/image.png)
 
 ###Laatija	Timo Heinonen
 
