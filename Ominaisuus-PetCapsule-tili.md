@@ -44,7 +44,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Testitapaukset
 
-* [Ominaisuus PetCapsule tili](PetCapsule tili)
+* [Testitapaus PetCapsule tili](PetCapsule tili)
 
 
 
