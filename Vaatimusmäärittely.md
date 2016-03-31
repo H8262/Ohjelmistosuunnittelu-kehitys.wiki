@@ -77,6 +77,8 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
+* [Profiilit](Asiakasprofiilit)
+
 Esimerkkejä! korvatkaa
 
   * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
