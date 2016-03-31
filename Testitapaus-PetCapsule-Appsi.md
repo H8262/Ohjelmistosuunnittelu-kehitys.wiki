@@ -18,7 +18,7 @@ PetCapsule appsin pitää asentua android, iOS, ja Windows alustoille.
 
 ### Linkit
 
-  * [Käyttötapaus PetCapsulen käyttö puhelimella](Käyttötapaus PetCapsule puhelimella)
+  * [Käyttötapaus PetCapsulen käyttö puhelimella](Käyttötapaus PetCapsulen käyttö puhelimella)
   * [Ominaisuus PetCapsule Appsi](Ominaisuus PetCapsule Appsi)
 
 ### Alkutilanne (Pre-state): 
