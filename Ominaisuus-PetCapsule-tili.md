@@ -25,7 +25,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Monen puhelin mallin tuki.
+* Yhteys on salattu.
+* Mahdollisuus palauttaa salasana.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
