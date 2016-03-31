@@ -45,6 +45,9 @@ Testataan PetCapsule appsin asennusta eri asetuksilla seuraavilla askeleilla
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Laite ja appsi toimii normaalisti asennuksen jälkeen.
+
 PASS Asennus kesti vähemmän kuin 30min.
+
 FAIL Laite ja appsi eivät toimi normaalisti asennuksen jälkeen.
+
 FAIL Asennus kesti enemmän kuin 30min.
