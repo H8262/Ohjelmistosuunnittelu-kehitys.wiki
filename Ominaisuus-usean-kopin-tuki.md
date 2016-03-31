@@ -34,16 +34,3 @@ Painamalla kuvaa päästään elukan profiiliin
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
-
-
-
-
