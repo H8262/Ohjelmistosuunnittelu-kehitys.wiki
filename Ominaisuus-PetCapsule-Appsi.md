@@ -17,12 +17,11 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Matias Moilanen pystyy PetCapsulen appsin avulla käyttää kameraa PetCapsule laitteessa jolloin hän voi pitemmällä matkalla katsoa mitä hänen varaaninsa tekee tai mitä hämähäkeille kuuluu.
-*Jarmo Purnu joutuu lähteä matkalle joka kestää yön yli mutta kissat pitäisi ruokkia aamusta. Hänellä on PetCapsule ja älypuhelimessa PetCapsule appsi jota käyttäen hän pystyy ruokkia kissansa PetCapsulen ruokkimis lisälaitteella heti aamusta.
-#3
+* Jarmo Purnu joutuu lähteä matkalle joka kestää yön yli mutta kissat pitäisi ruokkia aamusta. Hänellä on PetCapsule ja älypuhelimessa PetCapsule appsi jota käyttäen hän pystyy ruokkia kissansa PetCapsulen ruokkimis lisälaitteella heti aamusta.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Toimii suurimmalla osalla älypuhelimista.
+* Toimii yleisimmillä älypuhelimeilla.
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
@@ -30,9 +29,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* 
-* 
-
+* Asennus ei saa kestää 30min enempää.
 
 ### Testauksessa huomioitavaa:
 
