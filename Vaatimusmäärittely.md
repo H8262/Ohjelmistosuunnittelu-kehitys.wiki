@@ -134,8 +134,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 ### Käyttötapaus 1
 
 [Rekisteröinti](Käyttötapaus Rekisteröinti)
-[Käyttötapaus PetCapsulen käyttö puhelimella](Käyttötapaus PetCapsulen käyttö puhelimella)
-[Käyttötapaus Asennus](Käyttötapaus Asennus)
+
+[PetCapsulen käyttö puhelimella](Käyttötapaus PetCapsulen käyttö puhelimella)
+
+[Asennus](Käyttötapaus Asennus)
 
 ### Käyttötapaus 2
 
