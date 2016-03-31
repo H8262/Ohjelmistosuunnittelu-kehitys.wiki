@@ -180,12 +180,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
-
 ### Käyttötapaus 1
 
    * [Rekisteröinti](Käyttötapaus Rekisteröinti)
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Käyttötapaus 2
 
