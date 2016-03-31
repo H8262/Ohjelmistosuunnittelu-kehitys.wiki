@@ -17,8 +17,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Simo Selin haluaa pitää rotu koiransa ruoka ajan säännöllisenä joten hän voi verkko yhteyden kautta ruokkia koiransa.
-*Jamppa K. Ukka pystyy näkemään ferrettejänäs vaikkain on sairaalassa vuoteen omana. 
-#3
+* Jamppa K. Ukka pystyy näkemään ferrettejänäs vaikkain on sairaalassa vuoteen omana.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
