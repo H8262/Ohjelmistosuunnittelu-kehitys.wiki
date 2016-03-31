@@ -8,7 +8,7 @@ Käyttäjä pystyy hallitsemaan yhtä tai useampaa PetCapsule -laatikkoon asenne
 ###Laatija	Timo Heinonen
 
   * 25.2.2016/1.0
-  * Lisälaitteen valinta
+  * Lisälaitteen hallinta
 	
 ### Käyttäjäroolit
 
@@ -23,25 +23,18 @@ Käyttäjällä tulee olla rekisteröitynä vähintään yksi lisälaite kopissa
 
   * 1    Käyttäjä on valinnut oikean kopin
   * 2    Käyttäjä tuumailee mitä tekee
-  * 3    Käyttäjä avaa "hallitse" valikon
-  * 4    Käyttäjä voi valita haluamansa hallinta vaihtoehdon
+  * 3    Käyttäjä valitsee haluamansa lisälaitteen
+  * 4    Käyttäjä voi käyttää lisälaitetta ja hallinnoida sitä.
 
 ### Poikkeukset
  
-
+Jos käyttäjä valitsee väärän lisälaitteen, voi hän palata edelliseen valikkoon "palaa" painikkeella.
 
 
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Käyttäjä on valinnut haluamansa laitteen ja laite on käyttövalmis
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
+Joka kerta kun lisälaitetta käytetään
