@@ -151,11 +151,8 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 [Oikean kopin valinta PetCapsule sovelluksessa](Käyttötapaus Kopin valinta)
 
-Lisälaitteen valinta PetCapsule sovelluksessa
-![](https://www.lucidchart.com/publicSegments/view/e5a3adf4-d843-4ff7-9f45-44b0466c042b/image.png)
-"Herkkutykki"- laitteen käyttö
-![](https://www.lucidchart.com/publicSegments/view/e882acf8-c81e-463a-993d-66a57fb7ef45/image.png)
-
+[Lisälaitteen valinta/hallinta PetCapsule sovelluksessa](Käyttötapaus Lisälaitteen Hallinta)
+["Herkkutykki"- laitteen käyttö](Käyttötapaus Herkkutykin käyttö)
 
 ### Käyttötapaus 4
 [Oletus tilanne](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
