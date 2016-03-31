@@ -9,6 +9,7 @@ Prosessi kuuluu Puhelun muodostamiseen.
 ###Käyttäjäroolit ja käyttöoikeudet
 
 rooli 1 Käyttäjä - Suorittamisoikeus
+
 rooli 2 Admin - Kaikki oikeudet
 
 ###Esitiedot/ehdot
