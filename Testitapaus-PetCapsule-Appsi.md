@@ -10,11 +10,11 @@
 
 ### Testin kuvaus
 
-PetCapsule appsi pitää toimia yleisimmillä älypuhelimilla ja tableteilla.
+PetCapsule appsi asennetaan yleisimmille mobiili alustoille.
 
 ### Testin tavoite
 
-PetCapsule appsi asennetaan android, iOS, ja Windows alustoille.
+PetCapsule appsin pitää asentua android, iOS, ja Windows alustoille.
 
 ### Linkit
 
@@ -35,14 +35,16 @@ Testataan PetCapsule appsin asennusta eri asetuksilla seuraavilla askeleilla
 ### Huomioitava testin aikana
 
 * *Huomioi:* Ei tule poikkeuksia asennuksen aikana.
-* *Huomioi:* Asennus ei haittaa laitteen normaali käyttöä.
+* *Huomioi:* Asennus ei haittaa laitteen normaalia käyttöä.
+* *Huomioi:* Asennus ei kestä kauempaa kuin 30min.
 
 ### Testin lopputilanne (End-State)
 
- - PetCapsule appsi asentuu oikein ja toimii halutulla tavalla. Laite toimii normaalisti asennuksen jälkeen.
+ - PetCapsule appsi asentuu oikein alle 30 minuutissa ja toimii halutulla tavalla. Laite toimii normaalisti asennuksen jälkeen.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Laite ja appsi toimii normaalisti asennuksen jälkeen.
-
+PASS Asennus kesti vähemmän kuin 30min.
 FAIL Laite ja appsi eivät toimi normaalisti asennuksen jälkeen.
+FAIL Asennus kesti enemmän kuin 30min.
