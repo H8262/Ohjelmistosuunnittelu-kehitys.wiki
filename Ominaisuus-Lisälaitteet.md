@@ -35,14 +35,3 @@ https://www.fluidui.com/editor/live/preview/p_QTImuFTvx663qoT8pw6TdHgLDD3tllwQ.1
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
-
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
-
-
-
