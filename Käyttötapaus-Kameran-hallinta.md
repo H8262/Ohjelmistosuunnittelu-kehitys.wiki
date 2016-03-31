@@ -10,7 +10,7 @@
 
 **Esitiedot/ehdot**
 
-   Laite jolla käyttää PetCapsulea, sekä toimiva PetCapsule laite.
+    Laite jolla käyttää PetCapsulea, sekä toimiva PetCapsule laite.
 
 **Käyttötapauksen kuvatus**
 
