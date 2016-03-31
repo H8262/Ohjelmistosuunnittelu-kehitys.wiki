@@ -1,33 +1,37 @@
 ![](https://www.lucidchart.com/publicSegments/view/f3999eb6-c639-4959-8e86-492d2bb98452/image.png)
+Carita Tammelin
 
- **Laatija Akseli Koskela**
+11.2.2016 Versio 1.0
+Prosessi kuuluu Puhelun muodostamiseen.
 
-    6.3.2016 / 0.1
-    Kuvan yhdistäminen PetCapsuleen
+###Käyttäjäroolit ja käyttöoikeudet
 
-**Käyttäjäroolit**
+rooli 1 Käyttäjä - Suorittamisoikeus
 
-    Käyttäjä ottaa yhteyden PetCapsulen kameraan.
+rooli 2 Admin - Kaikki oikeudet
 
-**Esitiedot/ehdot**
+###Esitiedot/ehdot
 
-Käyttäjällä pitää olla ostettuna PetCapsule ja puhelin jolle on ladattu PetCapsule aplikaatio.
-Käyttötapauksen kuvaus
+Järjestelmä tietää mitä tietoja tarvitsee, mitä pitää olla tehtynä ja on aktiivisena suorituksen ajan. Käyttötapaus olettaa verkkoyhteyden olevan vahva, sekä laitteissa olevan oikea varustus.
 
-    1 Käyttäjä käynnistää PetCapsule aplikaation puhelimellaan
-    2 Käyttäjä lähettää käskyn näyttää kuvan
-    3 Käyttäjä näkee puhelimestaan PetCapsulessa olevan kameran kuvan
+Laitteet yhdistetään. Järjestelmä aktivoi kuvan ja äänen molempiin laitteisiin.
 
-**Poikkeukset**
+###Käyttötapauksen kuvaus
 
-Jos netti ei toimi silloin kuva ei näy. Jos kuitenkin netti toimii kunnolla eikä kuva näy niin silloin PetCapsulen huoltoon tulee olla yhteydessä.
+1 Laitteet on yhdistetty
+2 Laite aktivoi video- sekä puheyhteyden päälle
+3 Yhteys on muodostettu
 
-**Lopputulos**
-Käyttäjä näkee hyvin kopin kameran kuvan laitteellaan
+###Poikkeukset
 
-**Käyttötiheys**
-Käyttötiheys riippuu kokonaan käyttäjästä.
+P1 Puhelimessa ei ole kameraa
 
-**Sekvenssi kaavio**
+Käyttäjä valitsee videopuhelun, mutta puhelimessa ei ole kameraa. Virheilmoitus käyttäjälle. Käyttäjä valitsee soiton ilman video-ominaisuutta.
 
-![](https://www.lucidchart.com/publicSegments/view/dbb50c09-1944-4f6f-96f0-cf85fd415306/image.png)
+P2 Puhelimessa ei ole nettiyhteyttä
+
+Käyttäjä valitsee videopuhelun, mutta nettiyhteys ei ole päällä. Virheilmoitus käyttäjälle. Käyttäjä korjaa tilanteen ennen uutta yritystä. 
+
+###Lopputulos
+
+Käyttäjä saa selkeän videoyhteyden PetCapsule laatikkoonsa.
