@@ -40,7 +40,7 @@ Testataan PetCapsule appsin asennusta eri asetuksilla seuraavilla askeleilla
 
 ### Testin lopputilanne (End-State)
 
- - PetCapsule appsi asentuu oikein alle 30 minuutissa ja toimii halutulla tavalla. Laite toimii normaalisti asennuksen jälkeen.
+ - PetCapsule appsi asentuu oikein alle 30 minuutissa ja laite toimii normaalisti asennuksen jälkeen.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
