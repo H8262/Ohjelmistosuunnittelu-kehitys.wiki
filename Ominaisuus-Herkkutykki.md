@@ -10,7 +10,7 @@ Herkkutykki on lisälaite, joka ampuu herkun käyttäjän osoittamaan suuntaan.
 
 ### Käyttötapaukset (Use Cases)
 
-* [Käyttötapaus "Herkkutykin käyttö](Käyttötapaus Herkkutykin käyttö)
+* [Käyttötapaus "Herkkutykin käyttö"](Käyttötapaus Herkkutykin käyttö)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
