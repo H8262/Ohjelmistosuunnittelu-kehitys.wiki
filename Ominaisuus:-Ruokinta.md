@@ -1,6 +1,6 @@
 Ominaisuus ruokintahäiriön korjaus
 
- Ominaisuuden vastuuhenkilö: Akseli Koskela
+    Ominaisuuden vastuuhenkilö: Akseli Koskela
 
 Kuvaus
 
