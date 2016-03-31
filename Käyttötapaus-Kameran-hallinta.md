@@ -2,7 +2,6 @@
 
     31.3.2016 / 1.0
 
-**PetCapsulen kameran käyttö**
 
 **Käyttäjäroolit**
 
