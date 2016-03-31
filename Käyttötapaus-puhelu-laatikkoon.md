@@ -19,7 +19,9 @@ Laitteet yhdistetään. Järjestelmä aktivoi kuvan ja äänen molempiin laittei
 ###Käyttötapauksen kuvaus
 
 1 Laitteet on yhdistetty
+
 2 Laite aktivoi video- sekä puheyhteyden päälle
+
 3 Yhteys on muodostettu
 
 ###Poikkeukset
