@@ -8,7 +8,7 @@
 
 **Käyttötapaukset (Use Cases)**
 
-[Käyttötapaus](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
+    [Käyttötapaus](https://www.lucidchart.com/publicSegments/view/08c90168-a2a8-46dd-b420-9c8899c86967/image.png)
 
 **Alustavat käyttäjätarinat (User Storys)**
 
