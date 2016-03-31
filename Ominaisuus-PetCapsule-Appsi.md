@@ -21,15 +21,24 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Toimii yleisimmillä älypuhelimeilla.
+* Toimii yleisimmillä mobiililaitteilla.
+* Käyttäjä pystyy vaihtamaan tautakuvan halutessaan.
 
 ### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
 
 * Värisokea tila.
+* Helppokäyttöinen ja selkeä käyttöliittymä.
+* Ei vie liikaa resursseja mobiililaitteelta.
+* Appsin aukaiseminen kestää enintään 30s.
+* Appsi ei korruptoidu kun mobiililaitteesta loppuu virta.
+* Appsi ei rikkoudu kun se sammutetaan kesken alku latauksen.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Asennus ei saa kestää 30min enempää.
+* Appsi saa maksimissaan käyttää 20% resursseista.
+* 
 
 ### Testauksessa huomioitavaa:
 
