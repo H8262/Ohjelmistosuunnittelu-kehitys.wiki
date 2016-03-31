@@ -38,7 +38,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Asennus ei saa kestää 30min enempää.
 * Appsi saa maksimissaan käyttää 20% resursseista.
-* 
 
 ### Testauksessa huomioitavaa:
 
