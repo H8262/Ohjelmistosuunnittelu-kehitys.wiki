@@ -27,15 +27,21 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Yhteys on salattu.
 * Mahdollisuus palauttaa salasana.
+* Käyttäjä saa lisätä oman käyttäjäkuvan.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Selkeä ja helppokäyttöinen käyttöliittymä.
+* Yhteydenotto palvelimelle saa kestää enintään 30s.
+* Kirjautumis istunto vanhentuu 30min toimettomana olon jälkeen.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Maksimi määrä PetCapsuleja yhdellä tilillä 7 laitetta.
 * Samaa PetCapsulea ei voi liittää moneen tiliin.
+* Käyttäjänimi saa olla eninetään 20 merkkiä pitkä.
+* Salasanan on oltava vähintään 8 merkkiä pitkä ja sisältää isoja ja pieniä kirjaimia sekä numeroita.
 
 
 ### Testauksessa huomioitavaa:
