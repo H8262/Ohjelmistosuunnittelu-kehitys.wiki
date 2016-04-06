@@ -25,7 +25,9 @@ Painamalla kuvaa päästään elukan profiiliin
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Sovelluksen tulee tukea useita PetCapsuleita
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|V201| Kopin valinta saa kestää maksimissaan 4 sekuntia. | Toiminnnallinen | Timo Heinonen |
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
