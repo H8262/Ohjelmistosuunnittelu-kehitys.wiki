@@ -109,13 +109,21 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * UI-Näkymä ?
   * Testauksessa huomioitava verkkoyhteys, yhteensopivuus
 
-### Ominaisuus 3 
+### Ominaisuus 3.1 Usean kopin tuki
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * [Ominaisuuden kuvaus](Ominaisuus usean kopin tuki)
+  * Käyttäjällä tulee olla useita koppeja
+
+### Ominaisuus 3.2 Lisälaitteet
+
+  * [Ominaisuuden kuvaus](Ominaisuus Lisälaitteet)
+  * Käyttäjällä voi olla useita lisälaitteita
+
+### Ominaisuus 3.3 "Herkkutykki"
+
+  * [Ominaisuuden kuvaus](Ominaisuus herkkutykki)
+  * Herkkutykki on hassunhauska lisälaite.
+
 
 ### Ominaisuus 4
 
