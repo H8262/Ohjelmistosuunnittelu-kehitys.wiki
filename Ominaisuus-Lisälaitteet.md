@@ -23,14 +23,12 @@ Käyttäjä voi rekisteröidä tililleen useita lisälaitteita ja hallinnoida ni
 ![](http://i.imgur.com/EF9oRQj.png)
 https://www.fluidui.com/editor/live/preview/p_QTImuFTvx663qoT8pw6TdHgLDD3tllwQ.1457611463356
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät vaatimukset
 
-* Sovelluksen tulee tukea useita lisälaitteita
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|V2101| Sovelluksen tulee tukea useita lisälaitteita. | Toiminnallinen | Timo Heinonen |
+|V2102| Lisälaitteen valintaan saa kestää maksimissaan 3 sekuntia.  | Toiminnnallinen | Timo Heinonen |
+|V2103| Lisälaitteet tulee olla irroitettavissa. | Toiminnnallinen | Timo Heinonen |
+|V2104| Lisälaitteiden valmiustila tulee näyttää lisälaitteet etusivulla.  | Toiminnnallinen | Timo Heinonen |
 
