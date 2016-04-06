@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : T201
 
   * Testitapauksen suunnittelija: Timo Heinonen
   * Testitapauksen hyväksyjä: Timo Heinonen
