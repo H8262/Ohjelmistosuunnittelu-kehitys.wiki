@@ -22,14 +22,10 @@ Herkkutykki on lisälaite, joka ampuu herkun käyttäjän osoittamaan suuntaan.
 
 ![](https://raw.githubusercontent.com/H8262/Ohjelmistosuunnittelu-kehitys/master/tykkiherkunherkkutykin.png)
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät vaatimukset
 
-* Tykki ei saa vahingoittaa elukkaa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
+|V2201| Herkkutykin ampuma herkku ei saa vahingoittaa elukkaa. | Ei-Toiminnallinen | Timo Heinonen |
+|V2202| Herkkujen käydessä vähiin, tulee sovelluksen ilmoittaa siitä käyttäjälle.  | Toiminnnallinen | Timo Heinonen |
+|V2203| . | Toiminnnallinen | Timo Heinonen |
