@@ -15,7 +15,7 @@ Käyttäjä voi rekisteröidä tililleen useita lisälaitteita ja hallinnoida ni
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin valita useita lisälaitteita, koska elukkani pitää niistä.
+* Käyttäjänä haluan, että voin valita useita lisälaitteita, koska elukkani tarvitsee ärsykkeitä.
 
 
 ### Käyttöliittymänäkymä/mock
@@ -31,4 +31,5 @@ https://www.fluidui.com/editor/live/preview/p_QTImuFTvx663qoT8pw6TdHgLDD3tllwQ.1
 |V2102| Lisälaitteen valintaan saa kestää maksimissaan 3 sekuntia.  | Toiminnnallinen | Timo Heinonen |
 |V2103| Lisälaitteet tulee olla irroitettavissa. | Toiminnnallinen | Timo Heinonen |
 |V2104| Lisälaitteiden valmiustila tulee näyttää lisälaitteet etusivulla.  | Toiminnnallinen | Timo Heinonen |
+|V2105| Sovelluksen kautta voi lähettä vikailmoituksen ylläpidolle. | Toiminnnallinen | Timo Heinonen |
 
