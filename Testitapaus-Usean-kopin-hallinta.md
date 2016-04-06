@@ -6,7 +6,8 @@
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.06.2015 - Timo Heinonen - Testitapaus luotu
+* versio 0.1 - 24.03.2015 - Timo Heinonen - Testitapaus luotu
+* versio 1.0 - 06.04.2015 - Timo Heinonen - Testitapaus valmis
 
 ### Testin kuvaus
 
