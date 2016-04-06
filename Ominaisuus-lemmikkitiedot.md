@@ -18,23 +18,9 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 ###Alustavat käyttäjätarinat (User Storys)
 
 Käyttäjänä haluan, että voin lisätä tiliini lisää lemmikkejä, jos hankin niitä lisää. 
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
-Käyttöliittymänäkymä/mock
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin Tervehdysviesti on pääkäyttäjän muokattavissa
-
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-Uuden tervehdysviestin generointi saa kestää < 0.5 s
-
-Ominaisuuteen liittyvät rajaukset
-
-Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-Testauksessa huomioitavaa:
-
-Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
-Aikataulu/Roadmap
+Vaatimus 32564. Profiiliin voi liittää useita PetCapsule-laatikoita.
+Vaatimus 43523. Profiilissa on oltava nappi tietojen muokkaukselle.
+Vaatimus 34564. Lemmikin profiilikuvan voi vaihtaa.
