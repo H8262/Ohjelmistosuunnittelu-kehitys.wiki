@@ -60,11 +60,8 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
+### Asiakaspolku Lisälaitteen käyttö [asiakasprofiili_1] näkökulmasta
+![](https://www.lucidchart.com/publicSegments/view/3f2552c6-3e97-417a-b1e7-780b11371b0e/image.png)
 
 ### Asiakaspolku puhelun muodostaminen [asiakasprofiili_1] näkökulmasta
 
