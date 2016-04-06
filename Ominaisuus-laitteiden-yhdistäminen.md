@@ -18,25 +18,12 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 ###Alustavat käyttäjätarinat (User Storys)
 
 Käyttäjänä haluan, että puhelun muodostaminen on helppoa, koska osaan silloin varmasti tehdä sen.
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
+Ylläpitäjänä haluan, että järjestelmä yhdistää oikean tilin oikeaan laatikkoon.
 
-Käyttöliittymänäkymä/mock
+###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+Vaatimus 3456. Soitto-valikossa voi valita mihin laatikkoon soittaa.
 
-    Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-    Tervehdysviesti on pääkäyttäjän muokattavissa
+###Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-    Uuden tervehdysviestin generointi saa kestää < 0.5 s
-
-Ominaisuuteen liittyvät rajaukset
-
-    Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-Testauksessa huomioitavaa:
-
-    Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
-Aikataulu/Roadmap
+Vaatimus 24354. Puhelun yhdistäminen saa kestää < 10 s
