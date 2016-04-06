@@ -19,7 +19,7 @@ Testataan usean kopin valintaa, kun palvelinta kuormitetaan.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Kopin valinta ei saa kestää yli (4) sekuntia
+  * Vaatimus: [V2001](Ominaisuus usean kopin tuki) Kopin valinta ei saa kestää yli (4) sekuntia
   * Käyttötapaus: [Kopin valinta](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/K%C3%A4ytt%C3%B6tapaus-Kopin-valinta)
   * Ominaisuus: [Usean kopin tuki(https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-usean-kopin-tuki)
 
