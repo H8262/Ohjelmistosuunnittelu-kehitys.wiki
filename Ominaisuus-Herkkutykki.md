@@ -33,6 +33,7 @@ Herkkutykki on lisälaite, joka ampuu herkun käyttäjän osoittamaan suuntaan.
 |V2205| Tykki pitää olla irroitettavissa ja pestävissä. | Laadullinen | Timo Heinonen |
 |V2206| Tykki ei saa ampua herkkua elukkaa kohti. | Toiminnallinen | Timo Heinonen |
 |V2207| Tykkin ampuman herkun nopeus ei saa ylittää 1 m/s | Toiminnallinen | Timo Heinonen |
+|V2208| Tykin tulee kääntyä käyttäjän mukaan 180 astetta. | Toiminnallinen | Timo Heinonen |
 
 ### Ominaisuuteen liittyvät testitapaukset
 
