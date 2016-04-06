@@ -58,8 +58,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
 ### Asiakaspolku Lisälaitteen käyttö [asiakasprofiili_1] näkökulmasta
 ![](https://www.lucidchart.com/publicSegments/view/3f2552c6-3e97-417a-b1e7-780b11371b0e/image.png)
 
