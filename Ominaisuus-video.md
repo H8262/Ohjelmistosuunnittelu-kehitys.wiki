@@ -17,7 +17,6 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 ###Alustavat käyttäjätarinat (User Storys)
 
 Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. 
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
 
 ###Käyttöliittymänäkymä/mock
 
@@ -29,12 +28,23 @@ https://ninjamock.com/s/WDDMS
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-Tervehdysviesti on pääkäyttäjän muokattavissa
+Vaatimus 1452. Lemmikin nimi näkyy puhelun aikana ruudussa.
+Vaatimus 2342. Lemmikin nimen saa pois näkyvistä puhelun aikana asetuksista.
+Vaatimus 3124. Asetukset-valikon on oltava yhden napin takana.
+Vaatimus 4654. Asetukset-valikko on saatava auki siististi.
+Vaatimus 5123. Asetukset-valikosta on löydyttävä mute.
+Vaatimus 6342. Kamera-napin on oltava esillä näytöllä. 
+Vaatimus 8435. Puhelu on pystyttävä lopettamaan milloin vain.
+Vaatimus 9438. Soiton aikana on pystyttävä liikkumaan lemmikin profiiliin.
+Vaatimus 5536. Soitto on pystyttävä tekemään pelkän äänen kanssa.
+Vaatimus 3646. Soiton aikana on pystyttävä vaihtelemaan kuvan, sekä pelkän äänen välillä.
 
-###Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-Uuden tervehdysviestin generointi saa kestää < 0.5 s
+###Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+
+Vaatimus 23490. Puhelun yhdistäminen saa kestää < 10 s
+Vaatimus 45366. Puhelunäytön vaihtamisessa kameranäyttöön saa kestää < 0.5 s
+Vaatimus 34563. Puhelun lopettaminen saa kestää < 1 s
 
 ###Ominaisuuden testitapaus:
 
