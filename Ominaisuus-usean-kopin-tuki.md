@@ -23,16 +23,14 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 ![](http://i.imgur.com/rEmFFa7.png)
 Painamalla kuvaa päästään elukan profiiliin
 
-### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+### Ominaisuuteen liittyvät vaatimukset
 
 | Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-|V201| Kopin valinta saa kestää maksimissaan 4 sekuntia. | Toiminnnallinen | Timo Heinonen |
+|V2001| Kopin valinta saa kestää maksimissaan 4 sekuntia. | Toiminnnallinen | Timo Heinonen |
+|V2002| Jos käyttäjällä on vain yksi koppi, ei kopin valintaa suoriteta.  | Toiminnnallinen | Timo Heinonen |
+|V2003| Koppia valitessa tulee sovelluksen yhdistää oikeaan koppiin. | Toiminnnallinen | Timo Heinonen |
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+## Ominaisuuteen kuuluvat testitapaukset
 
-
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+[Testitapaus usean kopin hallinta](Testitapaus usean kopin hallinta)
