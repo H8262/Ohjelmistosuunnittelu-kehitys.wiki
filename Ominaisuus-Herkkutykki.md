@@ -28,4 +28,8 @@ Herkkutykki on lisälaite, joka ampuu herkun käyttäjän osoittamaan suuntaan.
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 |V2201| Herkkutykin ampuma herkku ei saa vahingoittaa elukkaa. | Ei-Toiminnallinen | Timo Heinonen |
 |V2202| Herkkujen käydessä vähiin, tulee sovelluksen ilmoittaa siitä käyttäjälle.  | Toiminnnallinen | Timo Heinonen |
-|V2203| . | Toiminnnallinen | Timo Heinonen |
+|V2203| Herkkutykkiin yhdistäminen saa kestää maksimissaan 5 sekuntia. | Toiminnnallinen | Timo Heinonen |
+|V2204| Herkkutykkiin tulee mahtua kerrallaan n. 50 herkkua. | Toiminnnallinen | Timo Heinonen |
+|V2205| Tykki pitää olla irroitettavissa ja pestävissä. | Laadullinen | Timo Heinonen |
+|V2206| Tykki ei saa ampua herkkua elukkaa kohti. | Toiminnallinen | Timo Heinonen |
+|V2207| Tykkin ampuman herkun nopeus ei saa ylittää 1 m/s | Toiminnallinen | Timo Heinonen |
