@@ -40,9 +40,10 @@ Kopin tulee olla oikea
 
 ### Testin lopputilanne (End-State)
 
-Jokainen kopin valinta onnistui
+Kopin valinta on suoritettu vähintään 10 kertaa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS kopin valintaan kului aikaa =< 4 sekuntia
+PASS kopin valintaan kului aikaa =< 4 sekuntia ja koppi oli oikea.
+FAIL kopin valintaan kului aikaa > 4 sekuntia ja/tai kopin valinta epäonnistui.
 
