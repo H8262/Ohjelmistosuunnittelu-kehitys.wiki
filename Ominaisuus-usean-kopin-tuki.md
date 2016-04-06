@@ -30,6 +30,7 @@ Painamalla kuvaa päästään elukan profiiliin
 |V2001| Kopin valinta saa kestää maksimissaan 4 sekuntia. | Toiminnnallinen | Timo Heinonen |
 |V2002| Jos käyttäjällä on vain yksi koppi, ei kopin valintaa suoriteta.  | Toiminnnallinen | Timo Heinonen |
 |V2003| Koppia valitessa tulee sovelluksen yhdistää oikeaan koppiin. | Toiminnnallinen | Timo Heinonen |
+|V2004| Jos käyttäjä valitsee väärän kopin, tulee olla paluu painike kopinvalinta sivulle. | Toiminnnallinen | Timo Heinonen |
 
 ## Ominaisuuteen kuuluvat testitapaukset
 
