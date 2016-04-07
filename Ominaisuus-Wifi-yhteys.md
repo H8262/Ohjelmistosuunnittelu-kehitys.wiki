@@ -21,16 +21,21 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* WiFi antenni on korkealaautinen ja video stiimin lähetys onnistuu hyvin.
+* WiFi antenni on korkealaautinen
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
+* Päivitysten lataus ei saa häiritä laitteen muuta toimintaa
 * Video striimin yhdistäminen saa kestää enintään < 30.0 s
+* Video striimin video on oltava H.264 formaatissa
+* Äänen on oltava mp3 formaatissa
+* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Video striimin video on oltava H.264 formaatissa
-* Äänen on oltava mp3 formaatissa
+* Video striimin lähetys ei saa pätkiä 5 kertaa enempää 10 min.
+
+
 
 
 ### Testauksessa huomioitavaa:
