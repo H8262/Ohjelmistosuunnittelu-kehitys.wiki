@@ -175,17 +175,17 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen |
+| Vaatimus ID | Kuvaus | Tyyppi |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia mobiililaitteilla. (Android ja Windows phone)| Tekninen | "ASAP"-tuotantotiimi |
+|YVA0001| Palvelun täytyy toimia mobiililaitteilla. (Android ja Windows phone)| Tekninen |
 |YVA0002| Palvelun täytyy toimia nettiselaimen kautta | totetuts |  "ASAP"-tuotantotiimi |
-|YVA0003| Palvelun tulee tukea yli 50 000 sisäänkirjautunutta käyttäjää kerralla | Tekninen | "ASAP"-tuotantotiimi |
-|YVA0004| Palvelun täytyy olla täysin tietoturvallienn | Tekninen | "ASAP"-tuotantotiimi |
-|VAT0005| Käyttäjä voi tarvittaessa ottaa yhteyttä ylläpitoon | Toiminnnallinen | "ASAP"-tuotantotiimi |
-|VAT0006| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi |
-|VAT0007| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi |
-|VAL0008| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi |
-|VAL0009| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi |
+|YVA0003| Palvelun tulee tukea yli 50 000 sisäänkirjautunutta käyttäjää kerralla | Tekninen |
+|YVA0004| Palvelun täytyy olla täysin tietoturvallienn | Tekninen |
+|VAT0005| Käyttäjä voi tarvittaessa ottaa yhteyttä ylläpitoon | Toiminnnallinen |
+|VAT0006| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |
+|VAT0007| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen ||
+|VAL0008| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus |
+|VAL0009| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |
 
 # Lähteitä
 
