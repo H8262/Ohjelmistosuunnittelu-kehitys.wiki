@@ -25,7 +25,7 @@ https://www.fluidui.com/editor/live/preview/p_QTImuFTvx663qoT8pw6TdHgLDD3tllwQ.1
 
 ### Ominaisuuteen liittyvät vaatimukset
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 |V2101| Sovelluksen tulee tukea useita lisälaitteita. | Toiminnallinen | Timo Heinonen |
 |V2102| Lisälaitteen valintaan saa kestää maksimissaan 3 sekuntia.  | Toiminnnallinen | Timo Heinonen |
