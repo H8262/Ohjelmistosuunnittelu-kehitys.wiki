@@ -28,7 +28,7 @@ Käyttäjänä haluan, että puhelun saa myös kaiuttimelle.
 ![](http://i.imgur.com/TLl5sGh.png)
 
 
-https://ninjamock.com/s/WDDMS
+Täältä löytyy [linkitetty mock-up](https://ninjamock.com/s/WDDMS).
 
 ###Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
