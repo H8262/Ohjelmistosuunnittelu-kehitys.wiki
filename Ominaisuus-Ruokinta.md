@@ -25,3 +25,9 @@
 **Testauksessa huomioitavaa:**
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+
+**Vaatimukset**
+
+    Vaatimus 51465. Ruokaa pitää tulla lemmikille ilman käskyäkin.
+    Vaatimus 12541. Ruoka ei saa olla pilaantunutta.
+    Vaatimus 89764. Käyttäjän pitää pystyä itse poistamaan juttuneet ruuanpalat.
