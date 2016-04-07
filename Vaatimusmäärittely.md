@@ -170,13 +170,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Palvelun täytyy toimia mobiililaitteilla. (Android ja Windows phone)| Tekninen | "ASAP"-tuotantotiimi | P1 |
+|YVA0002| Palvelun täytyy toimia nettiselaimen kautta | totetuts |  "ASAP"-tuotantotiimi | P5 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
