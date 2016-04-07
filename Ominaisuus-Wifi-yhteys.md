@@ -27,9 +27,14 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Päivitysten lataus ei saa häiritä laitteen muuta toimintaa
 * Video striimin yhdistäminen saa kestää enintään < 30.0 s
-* Video striimin video on oltava H.264 formaatissa
-* Äänen on oltava mp3 formaatissa
-* 
+* Video striimin lähettäminen H.264 formaatissa pitää onnistua hyvin
+* Äänen lähettäminen MP3 formaatissa pitää onnistua hyvin
+* WiFi yhteyden kantaman pitää yltää vähintään 10m sisätiloissa
+* WiFi yhteyden kantaman pitää yltää vahintään 30m ulkona
+* WiFi moduulin pitää olla iskun kestävä
+* WiFi moduulin pitää olla kosteuden kestävä
+* WiFi moduuli pitää olla salasanalla suojattu
+* WiFi yhteys pitää olla suojattu TLS suojauksella
 
 ### Ominaisuuteen liittyvät rajaukset
 
