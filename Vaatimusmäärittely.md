@@ -81,10 +81,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ### Ominaisuus 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * [Ominaisuus 1 Wifi yhteys](Ominaisuus Wifi yhteys)
+  * PetCapsulessa on Wifi yhteys
+  * WiFi moduuli pitää olla salasanalla suojattu ja WiFi yhteys pitää olla suojattu
+  * Testauksessa huomioitavaa WiFi yhteyden kantama on oltava riittävä
 
 ### Ominaisuus 2 Videopuhelu
 
