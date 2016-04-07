@@ -1,4 +1,4 @@
-![](https://www.lucidchart.com/publicSegments/view/a0b8fa6c-e5c6-4dc3-98ed-68b199ee5897/image.png)
+![](https://www.lucidchart.com/publicSegments/view/91c78aad-33e6-4374-8aae-9720fd614146/image.png)
 
 **Laatija Akseli Koskela**
 
