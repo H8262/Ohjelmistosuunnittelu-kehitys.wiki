@@ -25,7 +25,7 @@ Painamalla kuvaa päästään elukan profiiliin
 
 ### Ominaisuuteen liittyvät vaatimukset
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 |V2001| Kopin valinta saa kestää maksimissaan 4 sekuntia. | Toiminnnallinen | Timo Heinonen |
 |V2002| Jos käyttäjällä on vain yksi koppi, ei kopin valintaa suoriteta.  | Toiminnnallinen | Timo Heinonen |
