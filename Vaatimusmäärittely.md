@@ -91,7 +91,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * [Ominaisuuden kuvaus](Ominaisuus video)
   * PetCapsule-laatikossa on oltava videonäyttö
   * Näyttö laatikossa, sekä kamera sovellusta käyttävässä laitteessa
-  * UI-Näkymä ?
   * Testauksessa huomioitava resoluutio, näyttölaitteen kunto, sekä soveltuvuus
 
 ### Ominaisuus 2.2 Laitteiden yhdistäminen
@@ -99,7 +98,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * [Ominaisuuden kuvaus](Ominaisuus laitteiden yhdistäminen)
   * Sovelluksen on oltava yhdistettynä oikeaan laatikkoon
   * Laitteet on pystyttävä yhdistämään
-  * UI-Näkymä ?
   * Testauksessa huomioitava soveltuvuus ja yhteys
 
 
@@ -108,7 +106,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * [Ominaisuuden kuvaus](Ominaisuus lemmikkitiedot)
   * Sovelluksessa on oltava oma tili
   * Sovellukseen on oltava yhdistettynä lemmikkejä/PetCapsule-laatikoita
-  * UI-Näkymä ?
   * Testauksessa huomioitava verkkoyhteys, yhteensopivuus
 
 ### Ominaisuus 3.1 Usean kopin tuki
@@ -127,13 +124,17 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   * Herkkutykki on hassunhauska lisälaite.
 
 
-### Ominaisuus 4
+### Ominaisuus 4.1 Kameran hallinta
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * [Ominaisuuden kuvaus](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-kameran-hallinta)
+
+### Ominaisuus 4.2 Oletus
+
+  * [Ominaisuuden kuvaus](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-oletus)
+
+### Ominaisuus 4.3 Ruokinta
+
+  * [Ominaisuuden kuvaus](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Ominaisuus-Ruokinta)
 
 ## Käyttötapaukset
 
