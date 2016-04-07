@@ -72,6 +72,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 * lorem ipsum
 * Blue Print-kuva ?
 
+### Asiakaspolku kopin valvonta [asiakasprofiili_4] näkökulmasta
+
+![](https://www.lucidchart.com/publicSegments/view/a19832cf-7c03-47d4-b3be-c4da00eed7ff/image.png)
+
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
