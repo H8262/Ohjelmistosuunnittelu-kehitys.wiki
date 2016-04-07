@@ -29,4 +29,9 @@
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
-Aikataulu/Roadmap
+## Vaatimukset
+
+    Vaatimus 5881. Kameran tulee kääntyä.
+    Vaatimus 4854. Käyttäjän tulee voida hallinnoida kameran liikettä.
+    Vaatimus 8743. Komennon ja kameran kääntymisen välillä tulee olla max. 1.5s viive.
+    Vaatimus 8134. Kuva ei saa katketa käännön aikana.
