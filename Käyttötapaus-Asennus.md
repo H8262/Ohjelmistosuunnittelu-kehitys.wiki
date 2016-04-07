@@ -14,21 +14,20 @@ Käyttäjä asentaa PetCapsulen käyttö kuntoon.
 
 ### Esitiedot/ehdot	
 
-PetCapsulella on erilaisia esiasetuspaketteja.
+PetCapsulella on erilaisia esiasetuspaketteja joita siihen voi asentaa internetin välityksellä.
 
 
 ### Käyttötapauksen kuvaus
 
   * 1 Käyttäjä laittaa laitteen päälle.
-  * 2 Käyttäjä valitsee esiasetus vaihtoehdoista haluamansa esiasetuspaketin.
-  * 3 Käyttäjä asentaa lisälaitteet.
-  * 4 Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
+  * 2 Käyttäjä valitsee sopivan esiasetuspaketin netistä.
+  * 3 Paketti latautuu koneelle.
+  * 4 Esiasetuspaketti asentuu.
+  * 5 Laite on käyttö valmis.
 
 ### Poikkeukset
- Yhteys asiakas palveluun.
+ P1 Netti katkeaa ja lataus keskeytyy, jolloin käyttäjälle tulee virheilmoitus.
+ P2 Esiasetuspaketin asennuksessa tulee virhe, jolloin käyttäjälle tulee ilmoitus että se pitää asentaa uudelleen.
 	
 ### Lopputulos	
 PetCapsule on asennettuna ja toiminta kuntoisena.
-
-### Käyttötiheys
-Asennuksen tarvitsee tehdä kerran.
