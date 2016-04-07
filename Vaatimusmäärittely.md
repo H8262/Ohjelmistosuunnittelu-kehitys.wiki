@@ -67,10 +67,10 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ![](https://www.lucidchart.com/publicSegments/view/daee349b-15c7-4f8f-8a19-20ebb0d95755/image.png)
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku tuotteen hankinta ja asennus Jarmo Purnu näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+* Jarmo Purnu hankkii ja asentaa PetCapsulen
+![](https://www.lucidchart.com/publicSegments/view/86414e1e-abb5-4e3b-80a6-4404685a9ae6/image.png)
 
 ### Asiakaspolku kopin valvonta [asiakasprofiili_4] näkökulmasta
 
