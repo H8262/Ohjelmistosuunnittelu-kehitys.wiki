@@ -174,43 +174,17 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia mobiililaitteilla. (Android ja Windows phone)| Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia nettiselaimen kautta | totetuts |  "ASAP"-tuotantotiimi | P5 |
-
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-
-# Käyttöliittymä prototyyppi
-
-
-### Prototyypin esittely
-
-   * Prototyuypit löytyvät ominaisuuksita.
-
+|YVA0001| Palvelun täytyy toimia mobiililaitteilla. (Android ja Windows phone)| Tekninen | "ASAP"-tuotantotiimi |
+|YVA0002| Palvelun täytyy toimia nettiselaimen kautta | totetuts |  "ASAP"-tuotantotiimi |
+|YVA0003| Palvelun tulee tukea yli 50 000 sisäänkirjautunutta käyttäjää kerralla | Tekninen | "ASAP"-tuotantotiimi |
+|YVA0004| Palvelun täytyy olla täysin tietoturvallienn | Tekninen | "ASAP"-tuotantotiimi |
+|VAT0005| Käyttäjä voi tarvittaessa ottaa yhteyttä ylläpitoon | Toiminnnallinen | "ASAP"-tuotantotiimi |
+|VAT0006| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi |
+|VAT0007| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi |
+|VAL0008| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi |
+|VAL0009| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi |
 
 # Lähteitä
 
