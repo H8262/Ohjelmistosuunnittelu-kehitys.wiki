@@ -19,7 +19,7 @@ Käyttäjällä pitää olla WiFi yhteys.
 
 ### Käyttötapauksen kuvaus
 
-  * 1   Käyttäjä valitsee jonki esiasennus vaihtoehdon.
+  * 1   Käyttäjä valitsee esiasennus vaihtoehdoista 
   * 2	Käyttäjä asentaa lisälaitteet.
   * 3	Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
 
