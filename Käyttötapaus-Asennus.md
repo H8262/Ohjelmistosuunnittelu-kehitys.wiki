@@ -19,9 +19,10 @@ Käyttäjällä pitää olla WiFi yhteys.
 
 ### Käyttötapauksen kuvaus
 
-  * 1   Käyttäjä valitsee esiasennus vaihtoehdoista 
-  * 2	Käyttäjä asentaa lisälaitteet.
-  * 3	Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
+  * 1 Käyttäjä laittaa laitteen päälle.
+  * 2 Käyttäjä valitsee esiasetus vaihtoehdoista haluamansa esiasetuspaketin.
+  * 3 Käyttäjä asentaa lisälaitteet.
+  * 4 Käyttäjä yhdistää laitteen WiFi yhteydellä verkkoon.
 
 ### Poikkeukset
  Yhteys asiakas palveluun.
