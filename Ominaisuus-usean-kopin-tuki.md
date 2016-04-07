@@ -16,7 +16,7 @@ Käyttäjä voi rekisteröidä tililleen useita koppeja ja hallinnoida niitä yh
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että voin valita kahden kopin välillä, koska minulla on useita elukoita.
-
+* Käyttäjänä haluan, että etusivulla on kuva elukastani, koska minulla on huono nimimuisti.
 
 ### Käyttöliittymänäkymä/mock
 
