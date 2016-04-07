@@ -27,6 +27,7 @@ PetCapsulella on erilaisia esiasetuspaketteja joita siihen voi asentaa interneti
 
 ### Poikkeukset
  P1 Netti katkeaa ja lataus keskeytyy, jolloin käyttäjälle tulee virheilmoitus.
+
  P2 Esiasetuspaketin asennuksessa tulee virhe, jolloin käyttäjälle tulee ilmoitus että se pitää asentaa uudelleen.
 	
 ### Lopputulos	
