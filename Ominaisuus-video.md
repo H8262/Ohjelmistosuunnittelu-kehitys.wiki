@@ -16,7 +16,10 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
 ###Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. Käyttäjänä haluan, että voin muokata lemmikkini tietoja myös soiton aikana.
+Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. 
+
+Käyttäjänä haluan, että voin muokata lemmikkini tietoja myös soiton aikana.
+
 Käyttäjänä haluan, että puhelun saa myös kaiuttimelle. 
 
 ###Käyttöliittymänäkymä/mock
