@@ -25,4 +25,9 @@ Ja vielä [linkki](https://www.fluidui.com/editor/live/preview/p_n9So0uybU5VOUMV
 
     Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
 
-###Aikataulu/Roadmap
+###Vaatimukset
+
+    Vaatimus 12568. Laitteen lämpötila ei saa nousta itsestään yli 35C
+    Vaatimus 66548. Käyttäjän pitää pystyä säätämään laitteellaan veden määrää.
+    Vaatimus 66549. Käyttäjän pitää pystyä säätämään laitteellaan herkkuruuan määrää.
+    Vaatimus 15486. Lemmikki ei saa jäädä loukkuun laitteen sisälle.
