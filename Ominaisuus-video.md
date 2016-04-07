@@ -16,7 +16,8 @@ Tätä käyttötapausta voidaan käyttää pohjana.
 
 ###Alustavat käyttäjätarinat (User Storys)
 
-Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. 
+Käyttäjänä haluan, että voin ottaa video-ominaisuuden myös pois käytöstä, jos puhelimessani ei ole kameraa. Käyttäjänä haluan, että voin muokata lemmikkini tietoja myös soiton aikana.
+Käyttäjänä haluan, että puhelun saa myös kaiuttimelle. 
 
 ###Käyttöliittymänäkymä/mock
 
@@ -53,6 +54,8 @@ Vaatimus 2353. Puhelun aikana on asetukset-valikosta pystyttävä ohjaamaan PetC
 Vaatimus 2357. Video-ominaisuuden saa poistettua käytöstä ennen puhelun yhdistämistä.
 
 Vaatimus 7456. Näytölle tulee ilmoitus, jos internet-yhteys on huono.
+
+Vaatimus 9893. Asetuksista saa puhelun myös kaiuttimelle, jotta muiden ominaisuuksien käyttö puhelun aikana helpottuisi.
 
 
 ###Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
